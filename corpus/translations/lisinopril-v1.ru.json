@@ -1,0 +1,602 @@
+[
+  {
+    "chunk_id": "lisinopril-v1-2cf5fa0076aa8a20b013",
+    "original_en": "Initial Therapy in adults: The recommended initial dose is 10 mg once a day. Dosage should be adjusted according to blood pressure response. The usual dosage range is 20 mg to 40 mg per day administered in a single daily dose. Doses up to 80 mg have been used but do not appear to give greater effect.",
+    "translation_ru": "Первоначальная терапия у взрослых: рекомендуемая первоначальная доза составляет 10 мг один раз в день. Доза должна корректироваться с учетом реакции на давление. Обычный диапазон дозирования составляет 20-40 мг в день, и он применяется в рамках единой ежедневной дозы. Используются дозы до 80 мг, но, как представляется, не дают более значительного эффекта.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-771f6e6c7f27a1488050",
+    "original_en": "Use with Diuretics in Adults",
+    "translation_ru": "Использование диуретиков в взрослых",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-25e5e084d8224ec32d5c",
+    "original_en": "If blood pressure is not controlled with lisinopril alone, a low dose of a diuretic may be added (e.g, hydrochlorothiazide, 12.5 mg). After the addition of a diuretic, it may be possible to reduce the dose of lisinopril.",
+    "translation_ru": "Если давление в крови не контролируется только с помощью лизиноприла, то может быть добавлена низкая доза диурета (например, гидрохлортиазид, 12,5 мг). После добавления диурета можно сократить дозу лизиноприла.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-c243eb3327cc9b6ed54a",
+    "original_en": "The recommended starting dose in adult patients with hypertension taking diuretics is 5 mg once per day.",
+    "translation_ru": "Рекомендуемая начальная доза для взрослых пациентов с гипертонией, принимающих диуретику, составляет 5 мг в день.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-36bc3cd9f67e5a6753a9",
+    "original_en": "Pediatric Patients 6 Years of Age and Older with Hypertension",
+    "translation_ru": "6-летние и пожилые пациенты с гипертензией",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-2d032f4559716ea6f457",
+    "original_en": "For pediatric patients with glomerular filtration rate > 30 mL/min/1.73m 2 , the recommended starting dose is 0.07 mg per kg once daily (up to 5 mg total). Dosage should be adjusted according to blood pressure response up to a maximum of 0.61 mg per kg (up to 40 mg) once daily. Doses above 0.61 mg per kg (or in excess of 40 mg) have not been studied in pediatric patients [see CLINICAL PHARMACOLOGY ( 12.3 )] .",
+    "translation_ru": "Для педиатров с глумерной фильтрацией > 30 мл/мин/1,73 м2 рекомендуемая начальная доза составляет 0,07 мг на кг в день (всего до 5 мг). Доза должна корректироваться с учетом реакции на давление в крови в пределах максимального значения 0,61 мг на кг (до 40 мг) суточного времени. Дозы свыше 0,61 мг на кг (или свыше 40 мг) не были изучены у педиатров [см. CLINIC PHARMACOLOGY (12.3)] .",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-911c26df115b3565c324",
+    "original_en": "Lisinopril tablet USP is not recommended in pediatric patients < 6 years or in pediatric patients with glomerular filtration rate < 30 mL/min/1.73m 2 [see USE IN SPECIFIC POPULATIONS ( 8.4 ) and CLINICAL STUDIES ( 14.1 )] .",
+    "translation_ru": "Лизиноприл-табличка USP не рекомендуется для педиатров < 6 лет или для педиатров с глумерной фильтрацией < 30 мл/мин/1,73 м2 [см.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-d07fdece442f9de465ae",
+    "original_en": "The recommended starting dose for lisinopril, when used with diuretics and (usually) digitalis as adjunctive therapy for systolic heart failure, is 5 mg once daily. The recommended starting dose in these patients with hyponatremia (serum sodium < 130 mEq/L) is 2.5 mg once daily. Increase as tolerated to a maximum of 40 mg once daily.",
+    "translation_ru": "Рекомендуемая начальная доза для лизинотрила, когда она используется с диуретическими и (обычно) цифровыми средствами в качестве адъюнктной терапии для систолической сердечной недостаточности, составляет 5 мг в день. Рекомендуемая начальная доза у этих пациентов с гипонатремией (семенной натрием < 130 мэк/л) составляет 2,5 мг в день. Добавлять максимум 40 мг в день.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-41ff7b05f161b56cb008",
+    "original_en": "Diuretic dose may need to be adjusted to help minimize hypovolemia, which may contribute to hypotension [see WARNINGS AND PRECAUTIONS ( 5.4 ), and DRUG INTERACTIONS ( 7.1 )] . The appearance of hypotension after the initial dose of lisinopril does not preclude subsequent careful dose titration with the drug, following effective management of the hypotension.",
+    "translation_ru": "Возможно, потребуется скорректировать диуретическую дозу, с тем чтобы свести к минимуму гиповолемию, которая может способствовать гипотенции [см. ПРЕДУПРЕЖДЕНИЯ И ПРЕКРАЩЕНИЯ (5,4) и МЕЖПРАВИТЕЛЬСТВЕННЫЕ УСТРОЙСТВА НАРКОТИКА ( 7.1)] . Появление гипотенции после первоначальной дозы лизиноприла не исключает последующего тщательного тирации дозы с лекарственным средством после эффективного регулирования гипотензии.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-684209a5eb02fd01be56",
+    "original_en": "In hemodynamically stable patients within 24 hours of the onset of symptoms of acute myocardial infarction, give lisinopril tablets USP 5 mg orally, followed by 5 mg after 24 hours, 10 mg after 48 hours and then 10 mg once daily. Dosing should continue for at least six weeks.",
+    "translation_ru": "В случае гемидинамически стабильных пациентов в течение 24 часов после появления симптомов острого инфаркта миокарда, они получают таблетки лизиноприла USP 5 мг в устной форме, затем 5 мг через 24 часа, 10 мг через 48 часов и затем 10 мг один раз в день. Дозинг должен продолжаться не менее шести недель.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-5659d0350c46570550e4",
+    "original_en": "Initiate therapy with 2.5 mg in patients with a low systolic blood pressure (≤ 120 mmHg and > 100 mm Hg) during the first 3 days after the infarct [see WARNINGS AND PRECAUTIONS ( 5.4 )] . If hypotension occurs (systolic blood pressure ≤ 100 mmHg) a daily maintenance dose of 5 mg may be given with temporary reductions to 2.5 mg if needed. If prolonged hypotension occurs (systolic blood pressure < 90 mmHg for more than 1 hour) lisinopril should be withdrawn.",
+    "translation_ru": "Начать лечение с использованием 2,5 мг у пациентов с низким систолическим давлением ( ≤ 120 ммHg и > 100 мм Hg) в течение первых трех дней после инфаркта [см. RAINGS И PRECAUTES (5,4)] . Если происходит гипотензия (систотическое кровяное давление ≤ 100 ммГг), то при необходимости может быть предоставлена суточная доза в 5 мг при временном снижении до 2,5 мг. Если происходит продолжительное гипотензионное давление (систотическое кровяное давление < 90 ммHg в течение более 1 часа), то лизиноприл должен быть удален.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-cad3a3ca69e8f0be53e7",
+    "original_en": "No dose adjustment of lisinopril is required in patients with creatinine clearance > 30 mL/min. In patients with creatinine clearance ≥ 10 mL/min and ≤ 30 mL/min, reduce the initial dose of lisinopril to half of the usual recommended dose i.e., hypertension, 5 mg; systolic heart failure, 2.5 mg and acute MI, 2.5 mg. Up titrate as tolerated to a maximum of 40 mg daily. For patients on hemodialysis or creatinine clearance < 10 mL/min, the recommended initial dose is 2.5 mg once daily [see USE IN SPECIFIC POPULATIONS ( 8.7 ) and CLINICAL PHARMACOLOGY ( 12.3 )] .",
+    "translation_ru": "Для пациентов с креатинином с допуском на дозу не требуется корректировки лизинотрила >30 мл/мин. У пациентов с креатинином ≥ 10 мл/мин. и ≤ 30 мл/мин., сократить первоначальную дозу лизиноприла до половины обычной рекомендуемой дозы, т.е. гипертония, 5 мг; систолическая сердечно-сосудистая недостаточность, 2,5 мг и острая токсичность ИС, 2,5 мг. Поднять титр, как это допустимо, до 40 мг в день. Для пациентов, проходящих гемодиализ или креатининическое расчистка < 10 мл/мин., рекомендуемая первоначальная доза составляет 2,5 мг в день [см.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-7d20d2a0f8f9779ac19b",
+    "original_en": "Lisinopril is contraindicated in combination with a neprilysin inhibitor (e.g., sacubitril). Do not administer Lisinopril tablet USP within 36 hours of switching to or from sacubitril/valsartan, a neprilysin inhibitor [see WARNINGS and PRECAUTIONS ( 5.2 )].",
+    "translation_ru": "Лизиноприл контентируется в сочетании с ингибитором неприлизина (например, сакубитрил). Не вводить планшет Lisinopril USP в течение 36 часов после перехода на сакубит/валсарт, ингибитор неприлизина [см. WARINGS and PRECAUTES ( 5.2)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-fac7871f826378a000b4",
+    "original_en": "Lisinopril is contraindicated in patients with:",
+    "translation_ru": "Лизиноприл противопоставляется пациентам:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-3eb21c9291ca83295c2b",
+    "original_en": "a history of angioedema or hypersensitivity related to previous treatment with an angiotensin converting enzyme inhibitor",
+    "translation_ru": "история ангиоэдема или гиперчувствительности, связанной с предыдущим лечением с ангиотезеновым ингибитором фермента",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-08a318f5b52f38aa0e4a",
+    "original_en": "hereditary or idiopathic angioedema",
+    "translation_ru": "Наследственная или идиопатическая ангиоэдема",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-a82b0e205561776a9b05",
+    "original_en": "Do not co-administer aliskiren with lisinopril in patients with diabetes [see DRUG INTERACTIONS ( 7.4 )].",
+    "translation_ru": "Не следует совместно использовать алискирен с лизиноприлом у больных диабетом [см. DRUG InterACINS ( 7.4)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-aad7c26a2ec26427c2ce",
+    "original_en": "Lisinopril can cause fetal harm when administered to a pregnant woman. Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death. Resulting oligohydramnios can be associated with fetal lung hypoplasia and skeletal deformations. Potential neonatal adverse effects include skull hypoplasia, anuria, hypotension, renal failure, and death. When pregnancy is detected, discontinue lisinopril as soon as possible [see USE IN SPECIFIC POPULATIONS ( 8.1 )] .",
+    "translation_ru": "Лизиноприл может причинить вред плоду, когда он наносится беременной женщине. Использование лекарств, которые действуют в рамках системы рен-ангионезенсин во время второго и третьего триместров беременности, снижает почечную функцию плода и повышает уровень заболеваемости и смертности плода и новорожденных. Возникающие олигогидрамниоза могут быть связаны с гипоплазией легких плода и деформацией скелета. Потенциальные неблагоприятные последствия для новорожденных включают гипоплазию черепа, анурию, гипотенцию, почечную недостаточность и смерть. При обнаружении беременности прекращайте как можно скорее [см.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-defec7f939fdcb08de37",
+    "original_en": "Patients taking concomitant mTOR inhibitor (e.g. temsirolimus, sirolimus, everolimus) therapy or a neprilysin inhibitor may be at increased risk for angioedema. [see DRUG INTERACTIONS ( 7.7 , 7.8 )].",
+    "translation_ru": "Пациенты, которые принимают сопутствующий ингибитор mTR (например, темсиролимус, сиролимус, эверолимус) или ингибитор неприлизина, могут подвергаться повышенному риску ангиоэдемы. [см. DRUG InterACINS (7.7, 7.8)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-f9af621bb86bcad73187",
+    "original_en": "Angioedema",
+    "translation_ru": "Ангиоэдема",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-fa5e667b7b7c17bcaec5",
+    "original_en": "Head and Neck Angioedema:",
+    "translation_ru": "Голова и шея:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-2aa53870f6078e075fce",
+    "original_en": "Angioedema of the face, extremities, lips, tongue, glottis and/or larynx, including some fatal reactions, have occurred in patients treated with angiotensin converting enzyme inhibitors, including lisinopril, at any time during treatment. Patients with involvement of the tongue, glottis or larynx are likely to experience airway obstruction, especially those with a history of airway surgery. Lisinopril should be promptly discontinued and appropriate therapy and monitoring should be provided until complete and sustained resolution of signs and symptoms of angioedema has occurred.",
+    "translation_ru": "Ангиоэдема лица, конечностей, губ, языка, глотта и/или гортани, включая некоторые смертельные реакции, имела место в случае пациентов, которые лечились ангиотеном, преобразующими ферменты ингибиторы, включая лизинотрил, в любое время во время лечения. Пациенты, имеющие язык, глоттис или гортань, скорее всего, будут испытывать трудности с дыхательными путями, особенно те, которые в прошлом оперировали дыхательные пути. Лизиноприл следует незамедлительно прекратить, а также обеспечить надлежащую терапию и мониторинг до тех пор, пока не будет обеспечено полное и устойчивое разрешение симптомов и симптомов ангиоэдемы.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-36d68ca52dbab2eda1ad",
+    "original_en": "Patients with a history of angioedema unrelated to ACE inhibitor therapy may be at increased risk of angioedema while receiving an ACE inhibitor [see CONTRAINDICATIONS ( 4 )]. ACE inhibitors have been associated with a higher rate of angioedema in black than in non-black patients.",
+    "translation_ru": "Пациенты с ангиоэдемой, не связанной с ингибиторной терапией АСЕ, могут подвергаться повышенному риску ангиоэдемы, когда они получают ингибитор АСЕ [см. КОНТРАИНДИКИНС (4)]. Ингибиторы АСЕ связаны с более высоким уровнем ангиоэдемы у чернокожего, чем у нечерных пациентов.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-7d687febe4c2968fb4ef",
+    "original_en": "Intestinal Angioedema :",
+    "translation_ru": "Кишечная ангиодема:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-b8df39d342ee3b44ae4f",
+    "original_en": "Intestinal angioedema has occurred in patients treated with ACE inhibitors. These patients presented with abdominal pain (with or without nausea or vomiting); in some cases there was no prior history of facial angioedema and C-1 esterase levels were normal. In some cases, the angioedema was diagnosed by procedures including abdominal CT scan or ultrasound, or at surgery, and symptoms resolved after stopping the ACE inhibitor.",
+    "translation_ru": "Кишечная ангиодема наблюдается у пациентов, которые лечатся ингибиторами АЦЭ. Эти пациенты страдают брюшной болью (с тошнотой или без тошноты или рвоты); в некоторых случаях ранее не было никаких случаев ангиоэдемы лица и уровня содержания эстеразы C-1 были нормальными. В некоторых случаях ангиоэдему диагностировали с помощью процедур, включая сканирование брюшной КТ или ультразвуковое сканирование, или в ходе хирургической операции, и симптомы были устранены после остановки ингибитора АСЕ.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-860a86d9891c257e286a",
+    "original_en": "Anaphylactoid Reactions",
+    "translation_ru": "Анафилактоидные реакции",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-9ff096117b7e90ffaa01",
+    "original_en": "Anaphylactoid Reactions During Desensitization:",
+    "translation_ru": "Анафилактоидные реакции во время десенсибилизации:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-587fc74302c9944d0f95",
+    "original_en": "Two patients undergoing desensitizing treatment with hymenoptera venom while receiving ACE inhibitors sustained life-threatening anaphylactoid reactions.",
+    "translation_ru": "Два пациента, которые проходят курс лечения с помощью яда гименоптера, при получении ингибиторов АЦЭ, продолжали реагировать на анафилактоид, угрожающий жизни.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-124692439defebf32adc",
+    "original_en": "Anaphylactoid Reactions During Dialysis :",
+    "translation_ru": "Анафилактоидные реакции во время диализа:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-8f8e5b1d3bdfacb7ea22",
+    "original_en": "Sudden and potentially life threatening anaphylactoid reactions have occurred in some patients dialyzed with high-flux membranes and treated concomitantly with an ACE inhibitor. In such patients, dialysis must be stopped immediately, and aggressive therapy for anaphylactoid reactions must be initiated. Symptoms have not been relieved by antihistamines in these situations. In these patients, consideration should be given to using a different type of dialysis membrane or a different class of antihypertensive agent. Anaphylactoid reactions have also been reported in patients undergoing low-density lipoprotein apheresis with dextran sulfate absorption.",
+    "translation_ru": "В некоторых пациентах, которые диализуются с мембранами с высоким содержанием флюкс и лечатся одновременно с ингибитором АСЕ, происходят неожиданные и потенциально угрожающие жизни реакции. У таких пациентов диализ должен быть немедленно остановлен, и необходимо начать агрессивную терапию для анафилактоидной реакции. В этих ситуациях антигистами не были устранены симптомы. В случае этих пациентов следует рассмотреть возможность использования другого типа диализовой мембраны или другого класса антигипертородного вещества. По сообщениям, анафилактоидные реакции также наблюдаются у пациентов, страдающих низким содержанием липопротеина, аферозом с сульфатом декстрана.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-5565a31a68dc98ef1f56",
+    "original_en": "Monitor renal function periodically in patients treated with lisinopril. Changes in renal function including acute renal failure can be caused by drugs that inhibit the renin-angiotensin system. Patients whose renal function may depend in part on the activity of the renin-angiotensin system (e.g., patients with renal artery stenosis, chronic kidney disease, severe congestive heart failure, post-myocardial infarction or volume depletion) may be at particular risk of developing acute renal failure on lisinopril. Consider withholding or discontinuing therapy in patients who develop a clinically significant decrease in renal function on lisinopril [see ADVERSE REACTIONS ( 6.1 ), DRUG INTERACTIONS ( 7.4 )] .",
+    "translation_ru": "Периодически контролировать почечную функцию пациентов, проходящих лечение с помощью лизинотрила. Изменения в почечной функции, включая острую почечную недостаточность, могут быть вызваны лекарственными средствами, которые препятствуют функционированию системы рен-ангионезен. Пациенты, чья почечная функция может отчасти зависеть от деятельности системы ренин-ангионезенсин (например, больные с почечной артерией, хроническими заболеваниями почек, острой застойной сердечной недостаточности, послемиокардическим инфарктом или истощением объема), могут подвергаться особому риску возникновения острой почечной недостаточности на лизиноприл. Рассмотреть возможность отказа или прекращения лечения пациентов, у которых наблюдается клинически значительное снижение почечной функции на лизинотриле [см. ADVERSE RACINS ( 6.1), DRUG internationals (7.4)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-b141aa0e78544e313df1",
+    "original_en": "Lisinopril can cause symptomatic hypotension, sometimes complicated by oliguria, progressive azotemia, acute renal failure or death. Patients at risk of excessive hypotension include those with the following conditions or characteristics: heart failure with systolic blood pressure below 100 mmHg, ischemic heart disease, cerebrovascular disease, hyponatremia, high dose diuretic therapy, renal dialysis, or severe volume and/or salt depletion of any etiology.",
+    "translation_ru": "Лизиноприл может вызвать симптоматическое гипотензирование, которое иногда осложняется олигурией, прогрессивной азотемией, острой почечной недостаточностью или смертью. К пациентам, подверженным риску чрезмерной гипотенции, относятся пациенты со следующими условиями или характеристиками: сердечная недостаточность при систолическом кровяном давлении менее 100 ммHg, ишемическая болезнь сердца, цереброваскулярная болезнь, гипонатремия, диуретристическая терапия высокой дозы, почечная диализ или серьезный объем и/или истощение соли в любой этиологии.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-8a05e98a9665f402d5a7",
+    "original_en": "In these patients, lisinopril should be started under very close medical supervision and such patients should be followed closely for the first two weeks of treatment and whenever the dose of lisinopril and/or diuretic is increased. Avoid use of lisinopril in patients who are hemodynamically unstable after acute MI.",
+    "translation_ru": "В случае этих пациентов следует начинать работу по созданию лизинотрилов под очень строгим медицинским наблюдением, и за такими пациентами следует внимательно следить в течение первых двух недель лечения и всякий раз, когда увеличивается доза лизиноприла и/или диуретики. Избегайте использования лизиноприла у пациентов, которые гемодинамически нестабильны после острого ИС.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-4eb9b1f7648f4d5f6f27",
+    "original_en": "Symptomatic hypotension is also possible in patients with severe aortic stenosis or hypertrophic cardiomyopathy.",
+    "translation_ru": "Симптоматическое гипотенирование возможно также у пациентов с сильным аортальным стенозом или гипертрофической кардиомиопатией.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-f1b14746b8e58697c2de",
+    "original_en": "Surgery/Anesthesia",
+    "translation_ru": "Хирургия/анестезия",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-2e2e32a518ff8d6251b2",
+    "original_en": "In patients undergoing major surgery or during anesthesia with agents that produce hypotension, lisinopril may block angiotensin II formation secondary to compensatory renin release. If hypotension occurs and is considered to be due to this mechanism, it can be corrected by volume expansion.",
+    "translation_ru": "В случае пациентов, проходящих серьезную операцию или во время анестезии с агентами, вызывающими гипотенцию, лизиноприл может блокировать образование ангиотенсина II вторичнее, чем компенсационное высвобождение ренина. Если гипотензия возникает и считается связанной с этим механизмом, то она может быть скорректирована путем расширения объема.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-59a302ae40d6a288186b",
+    "original_en": "Serum potassium should be monitored periodically in patients receiving lisinopril. Drugs that inhibit the renin angiotensin system can cause hyperkalemia. Risk factors for the development of hyperkalemia include renal insufficiency, diabetes mellitus, and the concomitant use of potassium-sparing diuretics, potassium supplements and/or potassium-containing salt substitutes [see DRUG INTERACTIONS ( 7.1 )] .",
+    "translation_ru": "Следует периодически контролировать калий сухого сечения у пациентов, получающих лизиноприл. Наркотики, которые подавляют систему ренина ангиотенсинов, могут вызвать гиперкалемию. Факторы риска развития гиперкалемии включают в себя недостаточность почечной железы, сахарный диабет и связанное с этим использование диуретиков, содержащих калия, добавочных калия и/или заменителей калия [см. DRUG InterACTINS ( 7.1)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-12bfd7044f9aee5a43e0",
+    "original_en": "ACE inhibitors have been associated with a syndrome that starts with cholestatic jaundice or hepatitis and progresses to fulminant hepatic necrosis and sometimes death. The mechanism of this syndrome is not understood. Patients receiving ACE inhibitors who develop jaundice or marked elevations of hepatic enzymes should discontinue the ACE inhibitor and receive appropriate medical treatment.",
+    "translation_ru": "Ингибиторы АСЕ связаны с синдромом, который начинается с холестатической желтухи или гепатита и прогрессирует в печеночный некроз, а иногда и смерть. Механизм этого синдрома не понятен. Пациенты, получающие ингибиторы АЦЭ, которые развивают желтуху или имеют меткую высоту печени, должны прекратить использовать ингибитор АЦЕ и пройти соответствующее лечение.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-71faa4ddd9be61c1e742",
+    "original_en": "Initiation of lisinopril in patients on diuretics may result in excessive reduction of blood pressure. The possibility of hypotensive effects with lisinopril can be minimized by either decreasing or discontinuing the diuretic or increasing the salt intake prior to initiation of treatment with lisinopril. If this is not possible, reduce the starting dose of lisinopril tablets [see DOSAGE AND ADMINISTRATION ( 2.2 ) and WARNINGS AND PRECAUTIONS ( 5.4 )] .",
+    "translation_ru": "Инициирование лизиноприла у пациентов, страдающих диуретическими заболеваниями, может привести к чрезмерному снижению давления. Возможность гипотензионного воздействия с лизиноприлом может быть сведена к минимуму путем либо уменьшения, либо прекращения диуретического воздействия, либо увеличения поступления соли до начала лечения с использованием лизиноприла. Если это невозможно, то уменьшить дозу лизиноприлов [см. DOSAGE И АДМИНИСТРАТИВНЫЕ ФУНКЦИИ ( 2.2) и ПРЕДУПРЕЖДЕНИЯ И ПРЕКРАЩЕНИЯ (5,4)] .",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-9e2b199f8cc0a57c6f79",
+    "original_en": "Lisinopril attenuates potassium loss caused by thiazide-type diuretics. Potassium-sparing diuretics (spironolactone, amiloride, triamterene, and others) can increase the risk of hyperkalemia. Therefore, if concomitant use of such agents is indicated, monitor the patient's serum potassium frequently.",
+    "translation_ru": "Лизиноприл смягчает потерю калия, вызванную диуретиками тиазида. Риск гиперкалемии может повыситься в результате размножения католиков (спиронолактон, амилид, триамтерен и другие). Поэтому, если указывается на соответствующее использование таких веществ, часто отслеживайте калий сыворотки пациента.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-05e44b1861067ce3a043",
+    "original_en": "Concomitant administration of lisinopril and antidiabetic medicines (insulins, oral hypoglycemic agents) may cause an increased blood-glucose-lowering effect with risk of hypoglycemia.",
+    "translation_ru": "Соответствующее управление лизиноприл и антидиабетическими препаратами (инсулины, пероральные гипогликемии) может вызывать повышенный эффект снижения кровоизлияния с риском гипогликемии.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-e7e888c0dd00309c029f",
+    "original_en": "In patients who are elderly, volume-depleted (including those on diuretic therapy), or with compromised renal function, coadministration of NSAIDs, including selective COX-2 inhibitors, with ACE inhibitors, including lisinopril, may result in deterioration of renal function, including possible acute renal failure. These effects are usually reversible. Monitor renal function periodically in patients receiving lisinopril and NSAID therapy.",
+    "translation_ru": "У пациентов пожилого возраста, страдающих от истощения объема (включая пациентов, проходящих диуретическую терапию), или с нарушенной почечной функцией, совместное управление НБНВД, включая селективные ингибиторы COX-2, с ингибиторами АЦЭ, включая лизиноприл, может привести к ухудшению почечной функции, включая возможное острое почечное повреждение. Обычно эти эффекты обратимы. Периодически контролировать почечную функцию пациентов, получающих лизинотрил и АНБИД.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-9473753627ce46f7689e",
+    "original_en": "The antihypertensive effect of ACE inhibitors, including lisinopril, may be attenuated by NSAIDs.",
+    "translation_ru": "Антигипертензионное воздействие ингибиторов АСЕ, включая лизиноприл, может быть ослаблено НБНВД.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-8680455cafd7cc4448b1",
+    "original_en": "Dual blockade of the RAS with angiotensin receptor blockers, ACE inhibitors, or aliskiren is associated with increased risks of hypotension, hyperkalemia, and changes in renal function (including acute renal failure) compared to monotherapy.",
+    "translation_ru": "Двойная блокада РАС с ангиотенсиновыми блокаторами рецепторов, ингибиторами АСЕ или алискирена связана с повышенным риском гипотензии, гиперкалемии и изменениями в почечной функции (включая острую почечную недостаточность) по сравнению с монотерапией.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-4f2b12768daa79305d50",
+    "original_en": "The VA NEPHRON trial enrolled 1448 patients with type 2 diabetes, elevated urinary-albumin-to-creatinine ratio, and decreased estimated glomerular filtration rate (GFR 30 to 89.9 ml/min), randomized them to lisinopril or placebo on a background of losartan therapy and followed them for a median of 2.2 years. Patients receiving the combination of losartan and lisinopril did not obtain any additional benefit compared to monotherapy for the combined endpoint of decline in GFR, end state renal disease, or death, but experienced an increased incidence of hyperkalemia and acute kidney injury compared with the monotherapy group.",
+    "translation_ru": "В рамках исследования VA NEPHRON было зарегистрировано 1448 пациентов с диабетом второго типа, повышенным соотношением писсуар-альбумин-креатинин и снижением предполагаемой глумерной фильтрации (GFR 30-89,9 мл/мин.), их случайным образом засекли на лизиноприле или плацебо на фоне лосартанской терапии и следовали за ними в течение медианного периода в 2,2 года. Пациенты, получающие комбинацию лосартана и лисиноприла, не получали никаких дополнительных пособий по сравнению с монотерапией в случае совокупного снижения ОРГ, конечной болезни почечной железы или смерти, но сталкивались с более высокими показателями гиперкалемии и острых почечных травм по сравнению с монотерапевтической группой.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-556a67bcc9a837ad71aa",
+    "original_en": "In general, avoid combined use of RAS inhibitors. Closely monitor blood pressure, renal function and electrolytes in patients on lisinopril and other agents that affect the RAS.",
+    "translation_ru": "В целом избегать комбинированного использования ингибиторов ВАС. внимательно следить за давлением, почечной функцией и электролитами у пациентов на лизинотриле и других агентах, которые влияют на РАУ.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-94e10e2dcbdcb7c4b749",
+    "original_en": "Do not co-administer aliskiren with lisinopril in patients with diabetes. Avoid use of aliskiren with lisinopril in patients with renal impairment (GFR <60 ml/min).",
+    "translation_ru": "Не надо сослуживствовать алискирену с лизинотрилом у больных диабетом. Избегать использования алискирена с лизинотрилом у пациентов с почечными нарушениями (ГФР <60 мл/мин.).",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-9dfe9addc5bfc8226c4e",
+    "original_en": "Lithium toxicity has been reported in patients receiving lithium concomitantly with drugs, which cause elimination of sodium, including ACE inhibitors. Lithium toxicity was usually reversible upon discontinuation of lithium and the ACE inhibitor. Monitor serum lithium levels during concurrent use.",
+    "translation_ru": "Сообщалось о токсичности лития у пациентов, получающих литий параллельно с лекарственными средствами, что приводит к ликвидации натрия, включая ингибиторы АЦВ. Токсичность лития обычно была обратимой после прекращения использования лития и ингибитора АЦЭ. Мониторинг уровней сыворотки лития в ходе одновременного использования.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-660dbe683eb15f08484b",
+    "original_en": "Nitritoid reactions (symptoms include facial flushing, nausea, vomiting and hypotension) have been reported rarely in patients on therapy with injectable gold (sodium aurothiomalate) and concomitant ACE inhibitor therapy including lisinopril.",
+    "translation_ru": "По сообщениям, нитритоидные реакции (симптомы включают смыв лиц, тошноту, рвоту и гипотенцию) редко встречаются у пациентов, которые проходят лечение с инъекционным золотом (sodium aurothiomatal) и сопутствующим ингибиторным лечением ACE, включая лизиноприл.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-979827f6a74919893a65",
+    "original_en": "Patients taking concomitant mTOR inhibitor (e.g. temsirolimus, sirolimus, everolimus) therapy may be at increased risk for angioedema. [see WARNINGS AND PRECAUTIONS ( 5.2 )].",
+    "translation_ru": "Пациенты, которые принимают сопутствующие иммобилизаторы moTR (например, темсиролимус, сиролимус, эверолиму), могут подвергаться повышенному риску ангиоэдемы. [см. RAINGS И PRECAUTES ( 5.2)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-44c5fe4eff26354ca60f",
+    "original_en": "Patients taking concomitant neprilysin inhibitors may be at increased risk for angioedema. [see WARNINGS and PRECAUTIONS ( 5.2 )]",
+    "translation_ru": "Пациенты, берущие сопутствующие ингибиторы неприлизина, могут подвергаться повышенному риску ангиоэдемы. [см. WARINGS и PRECAUTES ( 5.2)]",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-e545101e5a96a69eab47",
+    "original_en": "Risk Summary",
+    "translation_ru": "Резюме рисков",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-8914fa03103134c80e46",
+    "original_en": "Lisinopril can cause fetal harm when administered to a pregnant woman. Use of drugs that act on the renin-angiotensin system during the second and third trimesters of pregnancy reduces fetal renal function and increases fetal and neonatal morbidity and death. Most epidemiologic studies examining fetal abnormalities after exposure to antihypertensive use in the first trimester have not distinguished drugs affecting the renin-angiotensin system from other antihypertensive agents. When pregnancy is detected, discontinue lisinopril as soon as possible.",
+    "translation_ru": "Лизиноприл может причинить вред плоду, когда он наносится беременной женщине. Использование лекарств, которые действуют в рамках системы рен-ангионезенсин во время второго и третьего триместров беременности, снижает почечную функцию плода и повышает уровень заболеваемости и смертности плода и новорожденных. В большинстве эпидемиологических исследований, посвященных изучению аномалий плода после воздействия антигипертензии в первом триместре, не было выявлено, что наркотики, влияющие на систему ренина-ангионезенина, отличаются от других антигипертосанитарных веществ. При обнаружении беременности прекращайте как можно скорее.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-3d6adb80c16843645be3",
+    "original_en": "The estimated background risk of major birth defects and miscarriage for the indicated population(s) are unknown. In the general U.S. population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively.",
+    "translation_ru": "Оценочный фоновый риск серьезных врожденных дефектов и выкидышей для указанной (указанных) группы населения (популяций) неизвестен. В целом в США прогнозируемый фоновый риск крупных врожденных дефектов и выкидышей при клинической беременности составляет 2-4% и 15%-20%, соответственно.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-e3ab6f77390a0582616a",
+    "original_en": "Clinical Considerations",
+    "translation_ru": "Клинические соображения",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-9e235e18c4e010a03f34",
+    "original_en": "Disease-associated Maternal and/or Embryo/Fetal Risk:",
+    "translation_ru": "Риск, связанный с болезнью матери и/или ребенка:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-15de99b90aa6af90bccb",
+    "original_en": "Hypertension in pregnancy increases the maternal risk for pre-eclampsia, gestational diabetes, premature delivery, and delivery complications (e.g., need for cesarean section, and post-partum hemorrhage). Hypertension increases the fetal risk for intrauterine growth restriction and intrauterine death. Pregnant women with hypertension should be carefully monitored and managed accordingly.",
+    "translation_ru": "Гипертензия в период беременности повышает материнский риск перед аклампсией, гестационным диабетом, преждевременными родами и осложнениями при родах (например, необходимость в кесаревом сечении и постнатальное кровотечение). Гипертензия повышает риск роста плода для внутриутробного роста и внутриутробной смерти. Беременные женщины с гипертонией должны подвергаться тщательному контролю и соответствующим мерам.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-b6dd78ea9a835415f727",
+    "original_en": "Fetal/Neonatal Adverse Reactions:",
+    "translation_ru": "Негативные реакции плода/неонатального ребенка:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-0c46c33fa2741c91b235",
+    "original_en": "Oligohydramnios in pregnant women who use drugs affecting the renin-angiotensin system in the second and third trimesters of pregnancy can result in the following: reduced fetal renal function leading to anuria and renal failure, fetal lung hypoplasia and skeletal deformations, including skull hypoplasia, hypotension, and death. In the unusual case that there is no appropriate alternative to therapy with drugs affecting the renin-angiotensin system for a particular patient, apprise the mother of the potential risk to the fetus.",
+    "translation_ru": "Олигогидрамниос у беременных женщин, употребляющих наркотики, влияющие на систему рин-ангионезенсона во втором и третьем триместре беременности, может привести к следующим последствиям: снижение почечной функции плода, приводящее к анурии и почечной недостаточности, гипоплазия легких плода и деформации скелета, включая гипоплазию черепа, гипотензию и смерть. В необычном случае, когда нет соответствующей альтернативы терапии с использованием лекарственных средств, затрагивающих систему рен-ангионезенсин для конкретного пациента, матери сообщается о потенциальном риске для плода.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "lisinopril-v1-367ff6a81e67714bd2e8",
+    "original_en": "Perform serial ultrasound examinations to assess the intra-amniotic environment. Fetal testing may be appropriate, based on the week of pregnancy. Patients and physicians should be aware, however, that oligohydramnios may not appear until after the fetus has sustained irreversible injury. Closely observe infants with histories of in utero exposure to lisinopril for hypotension, oliguria, and hyperkalemia. If oliguria or hypotension occur in neonates with a history of in utero exposure to lisinopril, support blood pressure and renal perfusion. Exchange transfusions or dialysis may be required as a means of reversing hypotension and substituting for disordered renal function.",
+    "translation_ru": "Провести серийные ультразвуковые обследования для оценки внутриамниотической среды. Анализ плода может быть целесообразным, если исходить из недели беременности. Однако пациенты и врачи должны знать, что олигогидрамнио могут появиться только после того, как плод получит необратимую травму. Пристальное внимание при этом уделяется детям, которые в утробе подвергаются воздействию лизиноприла, гипотенции, олигурии и гиперкалемии. Если олигурия или гипотензия происходят у новорожденных, которые в течение длительного времени подвергались воздействию лизиноприла, поддерживают кровяное давление и перфузии почечной железы. Для обращения вспять гипотенции и замены беспочвенной функции почечной функции может потребоваться переливание или диализ.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "1",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  }
+]

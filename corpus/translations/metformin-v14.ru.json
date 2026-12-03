@@ -1,0 +1,502 @@
+[
+  {
+    "chunk_id": "metformin-v14-bd4706d84d49c29bb585",
+    "original_en": "The recommended starting dose of metformin hydrochloride tablets is 500 mg orally twice a day or 850 mg once a day, given with meals.",
+    "translation_ru": "Рекомендуемая начальная доза метформиновых таблеток с гидрохлоридом составляет 500 мг в устной форме дважды в день или 850 мг в день, при этом они предоставляются в виде пищи.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-bac15e9743d76f5aa384",
+    "original_en": "Increase the dose in increments of 500 mg weekly or 850 mg every 2 weeks on the basis of glycemic control and tolerability, up to a maximum dose of 2550 mg per day, given in divided doses.",
+    "translation_ru": "Увеличить дозу в размере 500 мг еженедельно или 850 мг каждые две недели на основе глицемичной проверки и терпимости до максимальной дозы в 2550 мг в день, определяемой в разделенных дозах.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-36c5a9bd0548fdd13ec5",
+    "original_en": "Doses above 2000 mg may be better tolerated given 3 times a day with meals.",
+    "translation_ru": "Можно было бы лучше стерпеть дозы свыше 2000 мг, если бы они предоставлялись три раза в день при кормлении.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-e0b8b06e127048f64c21",
+    "original_en": "The recommended starting dose of metformin hydrochloride tablets for pediatric patients 10 years of age and older is 500 mg orally twice a day, given with meals.",
+    "translation_ru": "Рекомендуемая начальная доза метформиновых таблеток с гидрохлоридом для педиатров в возрасте 10 лет и старше составляет 500 мг в устной форме дважды в день, получая питание.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-a2c29a5f22edcde94ba9",
+    "original_en": "Increase dosage in increments of 500 mg weekly on the basis of glycemic control and tolerability, up to a maximum of 2000 mg per day, given in divided doses twice daily.",
+    "translation_ru": "Увеличение доз дозирования в размере 500 мг еженедельно на основе глицемичной проверки и терпимости, не более 2000 мг в день, при этом дважды в день в разделенных дозах.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-012745b62aec37ec5d8c",
+    "original_en": "Assess renal function prior to initiation of metformin hydrochloride tablets and periodically thereafter.",
+    "translation_ru": "Оценка почечной функции до инициирования метформиновых таблеток с гидрохлоридом и периодическое последующее проведение оценки.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-730cb2c0b0e03b81e341",
+    "original_en": "Metformin hydrochloride tablets are contraindicated in patients with an estimated glomerular filtration rate (eGFR) below 30 mL/minute/1.73 m 2 .",
+    "translation_ru": "Таблетки с гидрохлоридом метаформина контентируются у пациентов с предполагаемой глумерной фильтрацией (eGFR) менее 30 мл/мин./1,73 м2.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-78fdd64c174145e1e1f1",
+    "original_en": "Initiation of metformin hydrochloride tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended.",
+    "translation_ru": "Не рекомендуется начинать использование метформиновых таблеток с гидрохлоридом у пациентов с эГФром в диапазоне от 30 до 45 мл/мин./1.73 м2.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-0e9a8c402e90ad20946f",
+    "original_en": "In patients taking metformin hydrochloride tablets whose eGFR later falls below 45 mL/min/1.73 m 2 , assess the benefit risk of continuing therapy.",
+    "translation_ru": "У пациентов, которые принимают метформин-содержащие хлористые таблетки, эГФром которых позднее опускается ниже 45 мл/мин/1,73 м2, оценка риска продолжения терапии.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-8d61604badb13745c080",
+    "original_en": "Discontinue metformin hydrochloride tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].",
+    "translation_ru": "Распространяются метформины гидрохлорида, если пациент остс eGFR позднее опускается ниже 30 мл/мин./1.73 м2 [см. предупреждения и меры предосторожности (5.1)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-aed2c3cb7afad268ea5a",
+    "original_en": "Discontinue metformin hydrochloride tablets at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of liver disease, alcoholism, or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure; restart metformin hydrochloride tablets if renal function is stable.",
+    "translation_ru": "Распространять метформин-содержащие таблетки на период или до начала процедуры йодированной контрастной съемки у пациентов с эГФром в диапазоне 30-60 мл/мин./1,73 м 2; у пациентов с печени, алкоголизмом или сердечной недостаточностью; или у пациентов, которые будут подвергаться внутриартериальному йодированному контрасту. Переоценка eGFR через 48 часов после процедуры визуализации; возобновление использования метформиновых таблеток с гидрохлоридом при стабильной почечной функции.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-6e505fa85c160716fcf2",
+    "original_en": "Metformin hydrochloride tablets are contraindicated in patients with:",
+    "translation_ru": "Таблетки с гидрохлоридом метаформина контентируются у пациентов:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-029659e3a6c13403fc91",
+    "original_en": "Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ].",
+    "translation_ru": "Острое почечное расстройство (eGFR менее 30 мл/мин./1,73 м 2) [см. предупреждения и меры предосторожности (5.1)].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-6b61d1190503a5d11e99",
+    "original_en": "Hypersensitivity to metformin.",
+    "translation_ru": "Гиперчувствительность к метаформину.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-73f0ab84a1d8c4ae7820",
+    "original_en": "Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.",
+    "translation_ru": "Острый или хронический метаболический кислотныйоз, включая диабетический кетоацидоз, с комой или без нее.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-c6c4b38720b3f10b5382",
+    "original_en": "There have been postmarketing cases of metformin-associated lactic acidosis, including fatal cases. These cases had a subtle onset and were accompanied by nonspecific symptoms such as malaise, myalgias, abdominal pain, respiratory distress, or increased somnolence; however, hypotension and resistant bradyarrhythmias have occurred with severe acidosis. Metformin-associated lactic acidosis was characterized by elevated blood lactate concentrations (>5 mmol/L), anion gap acidosis (without evidence of ketonuria or ketonemia), and an increased lactate: pyruvate ratio; metformin plasma levels were generally >5 mcg/mL. Metformin decreases liver uptake of lactate increasing lactate blood levels which may increase the risk of lactic acidosis, especially in patients at risk.",
+    "translation_ru": "В постмаркетных случаях был отмечен метформин-акустический ацидоз, включая случаи со смертельным исходом. Эти случаи имели тонкий начало и сопровождались такими неспецифическими симптомами, как болезнь, мальгия, боль в животе, дыхательные расстройства или повышенная сомненность; однако гипотензия и резистентность брадиарритмии были вызваны сильным кислотозом. Метформин-азмесьоноз был характеризуется повышенными концентрациями лактата крови (>5 ммоль/л), анионным ацидозом (без признаков кетонурии или кетомии) и повышенным содержанием лаката: пируват; уровни плазмы метаформина, как правило, были >5 мкг/мл. Метформин уменьшает поглощение печени лактатом, повышающим уровень лактатной крови, что может повысить риск лактического кислотного заболевания, особенно у пациентов, подверженных риску.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-13147b71b1166fd13109",
+    "original_en": "If metformin-associated lactic acidosis is suspected, general supportive measures should be instituted promptly in a hospital setting, along with immediate discontinuation of metformin hydrochloride. In metformin hydrochloride treated patients with a diagnosis or strong suspicion of lactic acidosis, prompt hemodialysis is recommended to correct the acidosis and remove accumulated metformin (metformin hydrochloride is dialyzable with a clearance of up to 170 mL/min under good hemodynamic conditions). Hemodialysis has often resulted in reversal of symptoms and recovery.",
+    "translation_ru": "Если имеются подозрения в наличии метформин-сопутствующего лактического ацидоза, то в больницах следует незамедлительно принять общие меры поддержки, а также немедленно прекратить использование метформина, содержащего гидрохлорид. В случае метформиновых больных, прошедших лечение гидрохлорида, с диагнозом или сильным подозрением на лактический айтоид, рекомендуется быстро гемидиализировать для исправления кислотности и удаления накопленного метаформина (метформин гидрохлорид диализируется с допуском до 170 мл/мин. при хороших гемодинамических условиях). Гемодиализ часто приводит к обращению вспять симптомов и восстановлению.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-953af24ae82f8815794a",
+    "original_en": "Educate patients and their families about the symptoms of lactic acidosis and, if these symptoms occur, instruct them to discontinue metformin hydrochloride and report these symptoms to their healthcare provider.",
+    "translation_ru": "Просвещать пациентов и их семьи о симптомах лактического ацидоза и, если такие симптомы возникают, давать им указание прекратить использование гидрохлорида метформина и сообщать об этих симптомах своему поставщику медицинских услуг.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-b47167af016b33f1b5d1",
+    "original_en": "For each of the known and possible risk factors for metformin-associated lactic acidosis, recommendations to reduce the risk of and manage metformin-associated lactic acidosis are provided below:",
+    "translation_ru": "По каждому известному и возможному фактору риска при метформинированном лактическом ацидозе приводятся следующие рекомендации по снижению риска и регулированию связанного с метформином лактического ацидоза:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-6a92475e1ca5bfb730d5",
+    "original_en": "Renal impairment —The postmarketing metformin-associated lactic acidosis cases primarily occurred in patients with significant renal impairment.",
+    "translation_ru": "Дефекты реналов — Случаи метформин-акулезного метформина, связанные с рынком, в основном происходили у пациентов с серьезными почечными расстройствами.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-7d1e679a7320363f3c56",
+    "original_en": "The risk of metformin accumulation and metformin-associated lactic acidosis increases with the severity of renal impairment because metformin is substantially excreted by the kidney. Clinical recommendations based upon the patient’s renal function include [see Dosage and Administration (2.1) , Clinical Pharmacology (12.3) ] :",
+    "translation_ru": "Риск накопления метаформина и связанного с ним лактического кислотоза возрастает по мере серьезного нарушения почечной системы, поскольку метаформин в значительной степени экскрементируется почками. Клинические рекомендации, основанные на почечной функции пациента (People)s, включают [см. дозацию и управление (2.1) , клиническую фармакологию (12.3) ]:",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-e30cfeb0db5538522941",
+    "original_en": "Before initiating metformin hydrochloride, obtain an estimated glomerular filtration rate (eGFR). Metformin hydrochloride is contraindicated in patients with an eGFR less than 30 mL/min/1.73 m 2 [see Contraindications (4) ] . Initiation of metformin hydrochloride is not recommended in patients with eGFR between 30 to 45 mL/min/1.73 m 2 . Obtain an eGFR at least annually in all patients taking metformin hydrochloride. In patients at risk for the development of renal impairment (e.g., the elderly), renal function should be assessed more frequently. In patients taking metformin hydrochloride whose eGFR falls below 45 mL/min/1.73 m 2 , assess the benefit and risk of continuing therapy.",
+    "translation_ru": "Прежде чем начать использование гидрохлорида метформина, можно получить расчетную гломерную фильтрацию (eGFR). Метформин гидрохлорид противопоставляется пациентам с эГФром менее 30 мл/мин./1,73 м2 [см. Для пациентов с эГФром не рекомендуется начинать использование гидрохлорида метформина в диапазоне 30-45 мл/мин/1,73 м2. Получение EGFR по крайней мере ежегодно во всех пациентах, употребляющих метформин с гидрохлоридом. В случае пациентов, подверженных риску развития почечных расстройств (например, у пожилых), почечная функция должна оцениваться более часто. У пациентов, которые принимают метформин гидрохлорид, эГФром которого составляет менее 45 мл/мин/1,73 м2, оценка выгод и риска продолжения терапии.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-1f4be51bdeb22ac5f8b7",
+    "original_en": "Drug interactions — The concomitant use of metformin hydrochloride with specific drugs may increase the risk of metformin-associated lactic acidosis: those that impair renal function, result in significant hemodynamic change, interfere with acid-base balance, or increase metformin accumulation. Consider more frequent monitoring of patients.",
+    "translation_ru": "Взаимодействие наркотиков — Сопутствующее использование метаформина гидрохлорида с конкретными лекарственными средствами может повысить риск метформинозного лактического кислотного заболевания: это может отрицательно сказаться на почечной функции, привести к значительным гемодинамическим изменениям, воспрепятствовать балансу кислотной базы или увеличить накопление метаформина. Рассмотрим более частый контроль за пациентами.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-6b49974fb326cbc48a8e",
+    "original_en": "Age 65 or greater — The risk of metformin-associated lactic acidosis increases with the patient’s age because elderly patients have a greater likelihood of having hepatic, renal, or cardiac impairment than younger patients. Assess renal function more frequently in elderly patients.",
+    "translation_ru": "65 лет и старше — риск метформинозного лактического кислотоза возрастает с пациентом остя, поскольку пожилые пациенты имеют больше шансов на печенье, почечную или сердечно-сосудистую недостаточность, чем молодые пациенты. Более часто в пожилых пациентах проводится оценка почечной функции.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-8874af9942a329780c1f",
+    "original_en": "Radiologic studies with contrast — Administration of intravascular iodinated contrast agents in metformin-treated patients has led to an acute decrease in renal function and the occurrence of lactic acidosis. Stop metformin hydrochloride at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of hepatic impairment, alcoholism or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure, and restart metformin hydrochloride if renal function is stable.",
+    "translation_ru": "Радиологическое исследование с контрастом. Остановить метформин гидрохлорид во время или до начала процедуры йодированной контрастной съемки у пациентов с эГФром в диапазоне 30-60 мл/мин/1,73 м 2; у пациентов с печени, алкоголизмом или сердечной недостаточностью; или у пациентов, которые будут подвергаться внутриартериальному йодированному контрасту. Переоценка eGFR через 48 часов после процедуры визуализации и возобновление использования метформина гидрохлорида, если почечная функция стабильна.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-380873aa523cf2583c08",
+    "original_en": "Surgery and other procedures — Withholding of food and fluids during surgical or other procedures may increase the risk for volume depletion, hypotension, and renal impairment. metformin hydrochloride should be temporarily discontinued while patients have restricted food and fluid intake.",
+    "translation_ru": "Хирургия и другие процедуры. Удержание пищи и жидкостей в ходе хирургических или иных операций может повысить риск истощения объема, гипотенции и повреждения почек.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-51bf461ef8779bffd6dc",
+    "original_en": "Hypoxic states — Several of the postmarketing cases of metformin-associated lactic acidosis occurred in the setting of acute congestive heart failure (particularly when accompanied by hypoperfusion and hypoxemia). Cardiovascular collapse (shock), acute myocardial infarction, sepsis, and other conditions associated with hypoxemia have been associated with lactic acidosis and may cause prerenal azotemia. When such an event occurs, discontinue metformin hydrochloride.",
+    "translation_ru": "Гипоксик — Несколько случаев послерыночного метформинозного лактического кислотного заболевания произошли при наличии острой застойной сердечной недостаточности (особенно в сочетании с гипперукалацией и гипоксемией). Сердечно-сосудистый коллапс (шок), острый инфаркт миокарда, сепсис и другие заболевания, связанные с гипоксемией, были связаны с лактическим ацидозом и могут вызывать предренальную азотемию. В случае такого явления прекращайте использование метаформина, содержащего гидрохлорид.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-4d4b9dad5480316c07f6",
+    "original_en": "Excessive alcohol intake — Alcohol potentiates the effect of metformin on lactate metabolism. Patients should be warned against excessive alcohol intake while receiving metformin hydrochloride.",
+    "translation_ru": "Чрезмерное потребление алкоголя — алкоголь усиливает воздействие метаболизма метформина на лактат. Пациентам следует предупреждать о чрезмерном потреблении алкоголя при получении метаформина по гидрхлору.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-11ea94d9e3182c232cb4",
+    "original_en": "Hepatic impairment — Patients with hepatic impairment have developed cases of metformin-associated lactic acidosis. This may be due to impaired lactate clearance resulting in higher lactate blood levels. Therefore, avoid use of metformin hydrochloride in patients with clinical or laboratory evidence of hepatic disease.",
+    "translation_ru": "Дефекты печени — у пациентов с печени возникают случаи метформинозного лактического кислотоза. Это может быть вызвано дефектом в лактате, что приводит к повышению уровня лактатической крови. Поэтому не следует использовать метформин гидрохлорид у пациентов, у которых имеются клинические или лабораторные данные о печени.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-3f598638f36f067270f8",
+    "original_en": "In Metformin hydrochloride clinical trials of 29-week duration, a decrease to subnormal levels of previously normal serum vitamin B 12 levels was observed in approximately 7% of patients. Such decrease, possibly due to interference with B 12 absorption from the B 12 -intrinsic factor complex, may be associated with anemia but appears to be rapidly reversible with discontinuation of metformin hydrochloride or vitamin B 12 supplementation. Certain individuals (those with inadequate vitamin B 12 or calcium intake or absorption) appear to be predisposed to developing subnormal vitamin B 12 levels. Measure hematologic parameters on an annual basis and vitamin B 12 at 2 to 3 year intervals in patients on metformin hydrochloride and manage any abnormalities [see Adverse Reactions (6.1) ] .",
+    "translation_ru": "В ходе клинических испытаний на гидрохлорид метаформина продолжительностью 29 недель было отмечено снижение до субнормальных уровней ранее нормального содержания витамина В12 в сыворотке примерно 7% пациентов. Такое сокращение, возможно, в результате воздействия на поглощение B12 из комплекса факторов B 12 - Интринсик, может быть связано с анемией, но, как представляется, быстро обратимо с прекращением использования гидрохлорида метформина или добавки витамина B 12. Некоторые люди (не имеющие достаточного витамина В 12 или поглощающего или поглощенного кальция) по-видимому, предрасположены к разработке субнормальных уровней витамина В 12. Измерять гематоологические параметры на ежегодной основе и витамин В 12 через интервалы от 2 до 3 лет у пациентов, страдающих гидрохлоридом метформина, и устранять любые аномалии [см.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-934f3b9a167658632b69",
+    "original_en": "Insulin and insulin secretagogues (e.g., sulfonylurea) are known to cause hypoglycemia. Metformin hydrochloride may increase the risk of hypoglycemia when combined with insulin and/or an insulin secretagogue. Therefore, a lower dose of insulin or insulin secretagogue may be required to minimize the risk of hypoglycemia when used in combination with metformin hydrochloride [see Drug Interactions (7) ].",
+    "translation_ru": "Известно, что инсулин и инсулин-секретагоги (например, сульфонилурия) вызывают гипогликемию. Метформин гидрохлорид может повысить риск гипогликемии в сочетании с инсулином и/или инсулиновым секретагогом. Поэтому для сведения к минимуму риска гипогликемии, когда она используется в сочетании с гидрохлоридом метформина [см.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": false,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-82ea436fe9b26c6a39a4",
+    "original_en": "There have been no clinical studies establishing conclusive evidence of macrovascular risk reduction with metformin hydrochloride.",
+    "translation_ru": "Не проводилось никаких клинических исследований, которые позволили бы получить убедительные доказательства снижения макроваскулярного риска с помощью гидрохлорида метформина.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-4b65719b43ac89b4d046",
+    "original_en": "Table 3 presents clinically significant drug interactions with metformin hydrochloride.",
+    "translation_ru": "В таблице 3 представлены клинически значимые взаимодействия наркотиков с гидрохлоридом метформина.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-efdd38310e424418cc44",
+    "original_en": "Carbonic Anhydrase Inhibitors\nClinical Impact: | Carbonic anhydrase inhibitors frequently cause a decrease in serum bicarbonate and induce non-anion gap, hyperchloremic metabolic acidosis. Concomitant use of these drugs with metformin hydrochloride may increase the risk for lactic acidosis.\nIntervention: | Consider more frequent monitoring of these patients.\nExamples: | Topiramate, zonisamide, acetazolamide or dichlorphenamide.",
+    "translation_ru": "Углеродные ангидрасные ингибиторы :: Клиническое воздействие: : : Углеродные ангибиторы ангидры часто вызывают снижение содержания бикарбоната сыворотки и вызывают разрыв в неанионном диапазоне, гиперхлоремичный метаболический кислотоз. Соответствующее использование этих препаратов с метформином гидрохлорида может повысить риск лактического ацидоза. :: Рассмотреть возможность более частого наблюдения за этими пациентами. Примеры: : : Топирамат, зонисамид, ацетазоламид или дихлорфенамид.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-881c0dc229a0bd675dca",
+    "original_en": "Drugs that Reduce Metformin Hydrochloride Clearance\nClinical Impact: | Concomitant use of drugs that interfere with common renal tubular transport systems involved in the renal elimination of metformin (e.g., organic cationic transporter-2 [OCT2] / multidrug and toxin extrusion [MATE] inhibitors) could increase systemic exposure to metformin and may increase the risk for lactic acidosis [see Clinical Pharmacology (12.3) ].\nIntervention: | Consider the benefits and risks of concomitant use with metformin hydrochloride.\nExamples: | Ranolazine, vandetanib, dolutegravir, and cimetidine.",
+    "translation_ru": "Наркотики, сокращающие удаление метаформина из гидрохлорида :: Клиническое воздействие: :: Сопоставительное использование лекарственных средств, которые препятствуют функционированию общих систем переноса почек, связанных с ликвидацией почечных метформинов (например, органический кационный транспортер-2 [OCT2]/многонаркотические и токсиновые экструдиторы [MATE] ингибиторы), может повысить системное воздействие метаформина и может повысить риск лактического кислородия [см. клиническую фармакологию (12.3)]. Меры реагирования: ▸ Рассмотреть преимущества и риски одновременного использования метформина гидрохлорида. Примеры: : : Ranolazine, вандетний, долутегравир и симетидин.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-fb642735551d8927f1f6",
+    "original_en": "Alcohol\nClinical Impact: | Alcohol is known to potentiate the effect of metformin on lactate metabolism.\nIntervention: | Warn patients against excessive alcohol intake while receiving metformin hydrochloride.",
+    "translation_ru": "Алкоголь :: Известно, что алкоголь оказывает сильное воздействие на метаболизм метформина. Меры реагирования: :: Предупреждать пациентов о чрезмерном потреблении алкоголя при получении метаформина по гидрхлору.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-2cb4a54693e95a8e993f",
+    "original_en": "Insulin Secretagogues or Insulin\nClinical Impact: | Coadministration of metformin hydrochloride with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia.\nIntervention: | Patients receiving an insulin secretagogue or insulin may require lower doses of the insulin secretagogue or insulin.",
+    "translation_ru": "Инсулины или инсулиновые секретари Клиническое воздействие: : :: Совместное управление метформином гидрохлорида с инсулиновым секретогем (например, сульфонилуреей) или инсулином может повысить риск гипогликемии. :: Для пациентов, получающих инсулиновый секретог или инсулин, могут потребоваться более низкие дозы инсулина или инсуолина.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-1d08fb974a7127822780",
+    "original_en": "Drugs Affecting Glycemic Control\nClinical Impact: | Certain drugs tend to produce hyperglycemia and may lead to loss of glycemic control.\nIntervention: | When such drugs are administered to a patient receiving metformin hydrochloride, observe the patient closely for loss of blood glucose control. When such drugs are withdrawn from a patient receiving metformin hydrochloride, observe the patient closely for hypoglycemia.\nExamples: | Thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blockers, and isoniazid.",
+    "translation_ru": "Наркотики, затрагивающие гличемичную борьбу :: Некоторые лекарства, как правило, вызывают гипергликемию и могут привести к потере контроля за глицемией. ▪ Когда такие лекарства применяются к пациенту, получающему метформин сидрохлорида, внимательно наблюдайте за тем, как пациент теряет контроль над глюкозой крови. Когда такие лекарства удаляются у пациента, получающего метформин, гидрохлорид, он внимательно наблюдает за гипогликемией. Примеры: : : Тиазиды и другие диуретики, кортикостероиды, фенотиазины, щитовидные изделия, эстрогены, оральные противозачаточные средства, фенитуин, никотиновая кислота, симпатомиметика, блокаторы каналов кальция и изониазид.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-fd0f0d0c39c9d89c6aa1",
+    "original_en": "Risk Summary",
+    "translation_ru": "Резюме рисков",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-c2bb616168e7ef36f91a",
+    "original_en": "Limited data with metformin hydrochloride in pregnant women are not sufficient to determine a drug-associated risk for major birth defects or miscarriage. Published studies with metformin use during pregnancy have not reported a clear association with metformin and major birth defect or miscarriage risk [see Data]. There are risks to the mother and fetus associated with poorly controlled diabetes mellitus in pregnancy [see Clinical Considerations].",
+    "translation_ru": "Ограниченных данных о содержании метаформина в организме гидрохлорида у беременных женщин недостаточно для определения связанного с наркотиками риска серьезных родовых дефектов или выкидышей. Опубликованные исследования с использованием метаинформина в период беременности не показали четкой связи с метаформином и серьезными дефектами при рождении или риском выкидышей [см. данные]. Существует опасность для матери и плода, связанная с плохо контролируемым сахарным диабетом в период беременности [см. клинические соображения].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-79b0aa8c5db1e2511ad0",
+    "original_en": "No adverse developmental effects were observed when metformin was administered to pregnant Sprague Dawley rats and rabbits during the period of organogenesis at doses up to 2- and 5-times, respectively, a 2550 mg clinical dose, based on body surface area [see Data].",
+    "translation_ru": "Не было отмечено никакого негативного воздействия на развитие при применении метаформина к беременным крысам-спраге Доули и кроликам в период органогенезов при дозах до 2 и 5 раз соответственно 2550 мг клинической дозы, основанной на площади поверхности тела [см. данные].",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-c8d274f1433fb5fd1ecb",
+    "original_en": "The estimated background risk of major birth defects is 6 to 10% in women with pre-gestational diabetes mellitus with an HbA1C >7 and has been reported to be as high as 20 to 25% in women with a HbA1C >10. The estimated background risk of miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.",
+    "translation_ru": "По оценкам, фоновый риск серьезных пороков при рождении составляет от 6 до 10% у женщин с догейническим диабетом с содержанием HbA1C >7 и, согласно сообщениям, достигает 20-25% у женщин с содержанием HbA1C >10. Оценочный фоновый риск выкидыша для указанного населения неизвестен. В целом в США прогнозируемый фоновый риск крупных деторождений и выкидышей при клинической беременности составляет 2-4% и 15-20%, соответственно.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-8e1f655d7a48cb73bffb",
+    "original_en": "Clinical Considerations",
+    "translation_ru": "Клинические соображения",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-251118dc7a493907c954",
+    "original_en": "Disease-associated maternal and/or embryo/fetal risk",
+    "translation_ru": "Риск, связанный с болезнями, как материнство, так и/или эмбрион/родовой плод",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-9358f24329b0cc15898e",
+    "original_en": "Poorly-controlled diabetes mellitus in pregnancy increases the maternal risk for diabetic ketoacidosis, pre-eclampsia, spontaneous abortions, preterm delivery, stillbirth and delivery complications. Poorly controlled diabetes mellitus increases the fetal risk for major birth defects, stillbirth, and macrosomia related morbidity.",
+    "translation_ru": "Неудовлетворительно контролируемый сахарный диабет в период беременности повышает материнский риск диабетического кетоацидоза, предэклампсии, самопроизвольных абортов, предродовых родов, мертворождения и осложнений при родах. Неудовлетворительно контролируемый сахарный диабет повышает риск возникновения у плода серьезных дефектов при рождении, мертворождения и макросомии.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-d395c5eb5d3411ff7247",
+    "original_en": "Data",
+    "translation_ru": "Данные",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-3b42ccacb739d10420d2",
+    "original_en": "Human Data",
+    "translation_ru": "Данные о людях",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-b59abf12fa1719469e21",
+    "original_en": "Published data from post-marketing studies have not reported a clear association with metformin and major birth defects, miscarriage, or adverse maternal or fetal outcomes when metformin was used during pregnancy. However, these studies cannot definitely establish the absence of any metformin-associated risk because of methodological limitations, including small sample size and inconsistent comparator groups.",
+    "translation_ru": "Опубликованные данные постмаркетных исследований не свидетельствуют о четкой связи с метаформином и серьезными пороками при рождении, выкидышем или неблагоприятными последствиями для здоровья матери или плода, когда метформин использовался в период беременности. Однако эти исследования не могут однозначно установить отсутствие какого-либо метаинформированного риска из-за методологических ограничений, включая небольшие размеры выборки и непоследовательные группы компараторов.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-4d70b5fb5779cf813655",
+    "original_en": "Animal Data",
+    "translation_ru": "Данные о животных",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  },
+  {
+    "chunk_id": "metformin-v14-e2cc38004848abc68728",
+    "original_en": "Metformin hydrochloride did not adversely affect development outcomes when administered to pregnant rats and rabbits at doses up to 600 mg/kg/day. This represents an exposure of about 2 and 5 times a 2550 mg clinical dose based on body surface area comparisons for rats and rabbits, respectively. Determination of fetal concentrations demonstrated a partial placental barrier to metformin.",
+    "translation_ru": "Метформин гидрохлорид не оказывает негативного воздействия на развитие при его применении к беременным крысам и кроликам при дозах до 600 мг/кг в сутки. Это представляет собой воздействие примерно 2 и 5 мг клинической дозы, рассчитанной на 2550 мг, на основе сопоставления площади поверхности тела для крыс и кроликов, соответственно. Определение концентраций плода показало наличие частичного плацентального барьера для метаформина.",
+    "status": "machine_draft_not_clinically_reviewed",
+    "numeric_literals_preserved": true,
+    "source_version": "14",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "translation_model_revision": "bb09c99d180016eac6819df3dae68edb1690fdee"
+  }
+]

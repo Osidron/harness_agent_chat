@@ -1,0 +1,7 @@
+{
+  "model": "Helsinki-NLP/opus-mt-en-ru",
+  "revision": "bb09c99d180016eac6819df3dae68edb1690fdee",
+  "license": "Apache-2.0",
+  "execution": "local_cpu",
+  "status": "machine_draft_not_clinically_reviewed"
+}

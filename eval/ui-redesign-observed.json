@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "chat_list_without_dropdown": true,
+  "dots_hidden_until_icon_hover_or_focus": true,
+  "rename_and_delete_test_chat_observed": true,
+  "recoverable_delete": true,
+  "message_details_dialog": true,
+  "json_download_verified": true,
+  "english_only_in_source": true,
+  "source_is_plain_disclosure": true,
+  "settings_below_input": true,
+  "jump_anchor_verified": true,
+  "responsive_viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "full_test_run_passed": 51,
+  "latest_targeted_tests_passed": 8
+}

@@ -1,0 +1,11 @@
+{
+  "version": "3d3414979167c984dd6b21e8e58a32c94c67320767f7a5412cd6a311b91da667",
+  "corpus_version": "3d3414979167c984dd6b21e8e58a32c94c67320767f7a5412cd6a311b91da667",
+  "embedder": "intfloat/multilingual-e5-small",
+  "revision": {
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+  },
+  "chunks": 216,
+  "excluded": []
+}

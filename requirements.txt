@@ -1,0 +1,14 @@
+mcp==2.3.0
+streamlit==1.68.0
+pydantic==2.14.4
+requests==2.34.2
+defusedxml==0.7.1
+PyYAML==6.0.4
+jsonschema==4.26.0
+pytest==9.2.0
+qdrant-client==1.20.0
+sentence-transformers==6.3.0
+rank-bm25==0.2.2
+sentencepiece==0.2.3
+sacremoses==0.2.0
+skills-ref @ git+https://github.com/agentskills/agentskills.git@83021e2be457a9b6679148719c1f6074f0ad975e#subdirectory=skills-ref

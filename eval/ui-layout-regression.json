@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "fix": "inline composer after messages and diagnostics",
+  "browser_viewports": [
+    [
+      1506,
+      541
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "composer_in_main": true,
+  "floating_bottom_input": false,
+  "overlap_observed_after_fix": false,
+  "gap_after_last_message_px": 16,
+  "expanded_trace_checked": true,
+  "mode_switch_checked": true,
+  "ui_tests": 3,
+  "junit": "eval/ui-layout-tests.xml"
+}

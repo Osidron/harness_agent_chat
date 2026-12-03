@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "observed_via": "browser_ui",
+  "wide_viewport": [
+    1280,
+    720
+  ],
+  "narrow_viewport": [
+    390,
+    844
+  ],
+  "chat_default": true,
+  "exactly_two_pages": true,
+  "interaction_answer_source": "atorvastatin-v1-31280f756633419d3a7b",
+  "contraindication_answer_source": "metformin-v43-16c18f7d7e1140129991",
+  "same_chat_mode_switch": true,
+  "source_version_and_table_rows_visible": true,
+  "waiting_human_then_denied": true,
+  "red_flag_only_template": true,
+  "cold_start_timeout_observed": true,
+  "warm_retry_complete": true
+}

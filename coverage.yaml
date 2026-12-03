@@ -1,0 +1,23 @@
+{
+  "jurisdiction": "US",
+  "full_ingredient_labels": [
+    "metformin",
+    "lisinopril",
+    "atorvastatin"
+  ],
+  "partial_ingredient_mentions": [
+    "clarithromycin",
+    "gemfibrozil",
+    "cyclosporine",
+    "aliskiren",
+    "lithium",
+    "digoxin",
+    "warfarin",
+    "ibuprofen",
+    "topiramate",
+    "cimetidine",
+    "dolutegravir",
+    "ranolazine"
+  ],
+  "limits": "Полные выбранные разделы трех инструкций; дополнительные вещества — только явно названные сочетания. Парные проверки не доказывают безопасность набора. Пропущенные сведения не восполняются."
+}

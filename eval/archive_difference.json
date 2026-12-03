@@ -1,0 +1,27 @@
+{
+  "current_chunk": {
+    "id": "metformin-v43-740642e3e9840203a1ff",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "43",
+    "date": "20260921",
+    "status": "active",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Mitochondrial Diseases: Metformin may increase the risk of lactic acidosis in patients with mitochondrial diseases such as mitochondrial encephalomyopathy with lactic acidosis, and stroke-like episodes (MELAS) syndrome and maternally inherited diabetes and deafness (MIDD). Metformin hydrochloride tablets are not recommended in patients with mit ochon drial diseases such as MELAS syndrome and MIDD.",
+    "original_en": "Mitochondrial Diseases: Metformin may increase the risk of lactic acidosis in patients with mitochondrial diseases such as mitochondrial encephalomyopathy with lactic acidosis, and stroke-like episodes (MELAS) syndrome and maternally inherited diabetes and deafness (MIDD). Metformin hydrochloride tablets are not recommended in patients with mit ochon drial diseases such as MELAS syndrome and MIDD.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "e6453e4bacd44c07d687bbe1c757d17a40f29020d96571b49f5ef49402147403",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  "archive_doc": "metformin-v14",
+  "observed_difference": "В редакции 43 добавлено предупреждение о митохондриальных заболеваниях MELAS/MIDD; в сохраненной редакции 14 этого положения нет. Архив не используется для вывода об отсутствии риска.",
+  "checked_on": "2026-12-03"
+}

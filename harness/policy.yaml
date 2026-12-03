@@ -1,0 +1,4 @@
+version: '1'
+allow: [search, read_skill, run_script, renal_context, medication_rules]
+ask: [prepare_corpus_update]
+deny: [chart_write, prescribe, shell, arbitrary_url]

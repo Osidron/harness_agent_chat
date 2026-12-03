@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "doc_id": "metformin",
+      "version": "43",
+      "routes_from_xml": [
+        "ORAL"
+      ],
+      "forms": [
+        "TABLET, FILM COATED"
+      ],
+      "hash_setid_version_ingredient_check": "pass"
+    },
+    {
+      "doc_id": "lisinopril",
+      "version": "1",
+      "routes_from_xml": [
+        "ORAL"
+      ],
+      "forms": [
+        "TABLET"
+      ],
+      "hash_setid_version_ingredient_check": "pass"
+    },
+    {
+      "doc_id": "atorvastatin",
+      "version": "1",
+      "routes_from_xml": [
+        "ORAL"
+      ],
+      "forms": [
+        "TABLET, FILM COATED"
+      ],
+      "hash_setid_version_ingredient_check": "pass"
+    },
+    {
+      "doc_id": "metformin",
+      "version": "14",
+      "routes_from_xml": [
+        "ORAL"
+      ],
+      "forms": [
+        "TABLET, FILM COATED"
+      ],
+      "hash_setid_version_ingredient_check": "pass"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "real_embeddings": true,
+  "real_isolated_qdrant": true,
+  "production_manifest_unchanged": true,
+  "system_prompt_unchanged": true,
+  "synthetic_only": true
+}

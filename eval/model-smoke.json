@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "model": "qwen2.5-1.5b-instruct",
+  "base_url": "http://127.0.0.1:11434/v1",
+  "elapsed_seconds": 6.9529999999999745,
+  "reply": "{\n  \"final\": {\n    \"record_ids\": [],\n    \"evidence_refs\": [],\n    \"open_questions\": []\n  }\n}",
+  "usage": [
+    {
+      "completion_tokens": 33,
+      "prompt_tokens": 36,
+      "total_tokens": 69,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    }
+  ]
+}

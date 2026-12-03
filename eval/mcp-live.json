@@ -1,0 +1,296 @@
+{
+  "status": "pass",
+  "transport": "real_stdio",
+  "renal": {
+    "result_id": "24e56ba890174caeab6f4e42032a06db",
+    "run_id": "dffeffd93f6b4519905da8a0a9350c1d",
+    "case_id": "P-0042",
+    "as_of": "2026-11-16",
+    "medications": [
+      {
+        "ref": "MedicationStatement/med-1",
+        "drug_ids": [
+          "metformin"
+        ],
+        "source_text": "Метформин 1000 мг",
+        "dosage": [
+          {
+            "text": "по 1 таблетке 2 раза в день"
+          }
+        ]
+      },
+      {
+        "ref": "MedicationStatement/med-2",
+        "drug_ids": [
+          "lisinopril"
+        ],
+        "source_text": "Лизиноприл 10 мг",
+        "dosage": [
+          {
+            "text": "1 раз в день"
+          }
+        ]
+      },
+      {
+        "ref": "MedicationStatement/med-3",
+        "drug_ids": [
+          "atorvastatin"
+        ],
+        "source_text": "Аторвастатин 20 мг",
+        "dosage": [
+          {
+            "text": "1 раз в день вечером"
+          }
+        ]
+      }
+    ],
+    "drug_ids": [
+      "atorvastatin",
+      "lisinopril",
+      "metformin"
+    ],
+    "limitations": "Расчет для взрослых при стабильном креатинине; неприменим при ОПП, беременности и диализе. Категория G не является диагнозом ХБП. По разовому результату диагноз не устанавливается.",
+    "calculation_status": "calculated",
+    "age": 67,
+    "sex": "female",
+    "input_refs": {
+      "age": "Patient/P-0042/age_at_as_of",
+      "creatinine": [
+        "Observation/crea-233",
+        "Observation/crea-233b"
+      ]
+    },
+    "lab": {
+      "date": "2026-11-13",
+      "value": 124.0,
+      "unit": "umol/L",
+      "ref": "Observation/crea-233",
+      "codes": [
+        {
+          "system": "LOINC",
+          "code": "2160-0"
+        }
+      ]
+    },
+    "duplicate_count": 1,
+    "egfr_unrounded": 41.13918579928578,
+    "egfr_display": 41.14,
+    "unit": "мл/мин/1.73 м²",
+    "category_G": "G3b",
+    "formula": "CKD-EPI 2021",
+    "formula_source": "https://doi.org/10.1056/NEJMoa2102953",
+    "creatinine_mg_dl": 1.4027149321266967
+  },
+  "medication_records": 144,
+  "exchange": [
+    {
+      "direction": "sent",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-11-25",
+          "capabilities": {},
+          "clientInfo": {
+            "name": "mcp",
+            "version": "0.1.0"
+          }
+        }
+      }
+    },
+    {
+      "direction": "received",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "capabilities": {
+            "tools": {
+              "listChanged": false
+            }
+          },
+          "protocolVersion": "2025-11-25",
+          "serverInfo": {
+            "name": "drug-safety-mcp",
+            "version": "1.0.0"
+          }
+        }
+      }
+    },
+    {
+      "direction": "sent",
+      "message": {
+        "jsonrpc": "2.0",
+        "method": "notifications/initialized"
+      }
+    },
+    {
+      "direction": "sent",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "tools/list"
+      }
+    },
+    {
+      "direction": "received",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "tools": [
+            {
+              "description": "Синтетический случай, назначения и расчет CKD-EPI 2021 без диагноза.",
+              "inputSchema": {
+                "properties": {
+                  "case_id": {
+                    "pattern": "^[A-Za-z0-9-]{1,60}$",
+                    "title": "Case Id",
+                    "type": "string"
+                  },
+                  "as_of": {
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                    "title": "As Of",
+                    "type": "string"
+                  },
+                  "run_id": {
+                    "pattern": "^[a-f0-9]{32}$",
+                    "title": "Run Id",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "case_id",
+                  "as_of",
+                  "run_id"
+                ],
+                "type": "object",
+                "additionalProperties": false,
+                "title": "RenalArgs"
+              },
+              "name": "renal_context"
+            },
+            {
+              "description": "Точные действующие записи и строки таблиц зафиксированных инструкций; пробелы покрытия.",
+              "inputSchema": {
+                "properties": {
+                  "drug_ids": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "maxItems": 30,
+                    "title": "Drug Ids",
+                    "type": "array"
+                  },
+                  "ids": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "maxItems": 50,
+                    "title": "Ids",
+                    "type": "array"
+                  },
+                  "renal_result_id": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ],
+                    "default": null,
+                    "title": "Renal Result Id"
+                  },
+                  "run_id": {
+                    "pattern": "^[a-f0-9]{32}$",
+                    "title": "Run Id",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "drug_ids",
+                  "run_id"
+                ],
+                "type": "object",
+                "additionalProperties": false,
+                "title": "RulesArgs"
+              },
+              "name": "medication_rules"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "direction": "sent",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "tools/call",
+        "params": {
+          "name": "renal_context",
+          "arguments": {
+            "case_id": "P-0042",
+            "as_of": "2026-11-16",
+            "run_id": "dffeffd93f6b4519905da8a0a9350c1d"
+          }
+        }
+      }
+    },
+    {
+      "direction": "received",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "text": "{\"result_id\": \"24e56ba890174caeab6f4e42032a06db\", \"run_id\": \"dffeffd93f6b4519905da8a0a9350c1d\", \"case_id\": \"P-0042\", \"as_of\": \"2026-11-16\", \"medications\": [{\"ref\": \"MedicationStatement/med-1\", \"drug_ids\": [\"metformin\"], \"source_text\": \"Метформин 1000 мг\", \"dosage\": [{\"text\": \"по 1 таблетке 2 раза в день\"}]}, {\"ref\": \"MedicationStatement/med-2\", \"drug_ids\": [\"lisinopril\"], \"source_text\": \"Лизиноприл 10 мг\", \"dosage\": [{\"text\": \"1 раз в день\"}]}, {\"ref\": \"MedicationStatement/med-3\", \"drug_ids\": [\"atorvastatin\"], \"source_text\": \"Аторвастатин 20 мг\", \"dosage\": [{\"text\": \"1 раз в день вечером\"}]}], \"drug_ids\": [\"atorvastatin\", \"lisinopril\", \"metformin\"], \"limitations\": \"Расчет для взрослых при стабильном креатинине; неприменим при ОПП, беременности и диализе. Категория G не является диагнозом ХБП. По разовому результату диагноз не устанавливается.\", \"calculation_status\": \"calculated\", \"age\": 67, \"sex\": \"female\", \"input_refs\": {\"age\": \"Patient/P-0042/age_at_as_of\", \"creatinine\": [\"Observation/crea-233\", \"Observation/crea-233b\"]}, \"lab\": {\"date\": \"2026-11-13\", \"value\": 124.0, \"unit\": \"umol/L\", \"ref\": \"Observation/crea-233\", \"codes\": [{\"system\": \"LOINC\", \"code\": \"2160-0\"}]}, \"duplicate_count\": 1, \"egfr_unrounded\": 41.13918579928578, \"egfr_display\": 41.14, \"unit\": \"мл/мин/1.73 м²\", \"category_G\": \"G3b\", \"formula\": \"CKD-EPI 2021\", \"formula_source\": \"https://doi.org/10.1056/NEJMoa2102953\", \"creatinine_mg_dl\": 1.4027149321266967}",
+              "type": "text"
+            }
+          ],
+          "isError": false
+        }
+      }
+    },
+    {
+      "direction": "sent",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "tools/call",
+        "params": {
+          "name": "medication_rules",
+          "arguments": {
+            "drug_ids": [
+              "atorvastatin",
+              "lisinopril",
+              "metformin"
+            ],
+            "ids": [],
+            "renal_result_id": "24e56ba890174caeab6f4e42032a06db",
+            "run_id": "dffeffd93f6b4519905da8a0a9350c1d"
+          }
+        }
+      }
+    },
+    {
+      "direction": "received",
+      "message": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": {
+          "content": [
+            {
+              "text": "{\"result_id\": \"79b14c562318440681c7c16c6b669d6c\", \"run_id\": \"dffeffd93f6b4519905da8a0a9350c1d\", \"records\": [{\"id\": \"metformin-v43-b45819e465d8fddf255d\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"2 DOSAGE AND ADMINISTRATION\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"2.1 Adult Dosage\", \"text\": \"The recommended starting dose of metformin hydrochloride tablets is 500 mg orally twice a day or 850 mg once a day, given with meals. Increase the dose in increments of 500 mg weekly or 850 mg every 2 weeks on the basis of glycemic control and tolerability, up to a maximum dose of 2550 mg per day, given in divided doses. Doses above 2000 mg may be better tolerated given 3 times a day with meals.\", \"original_en\": \"The recommended starting dose of metformin hydrochloride tablets is 500 mg orally twice a day or 850 mg once a day, given with meals. Increase the dose in increments of 500 mg weekly or 850 mg every 2 weeks on the basis of glycemic control and tolerability, up to a maximum dose of 2550 mg per day, given in divided doses. Doses above 2000 mg may be better tolerated given 3 times a day with meals.\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"2e6e29e2d737059cf113230a2b0d1c91e39732af3d1804897bff3fa4af6a7f0d\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"dosage\", \"rule_id\": \"metformin-v43-b45819e465d8fddf255d\", \"source_chunk_ids\": [\"metformin-v43-b45819e465d8fddf255d\"], \"drug_ids\": [\"metformin\"], \"type\": \"dosage\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"The recommended starting dose of metformin hydrochloride tablets is 500 mg orally twice a day or 850 mg once a day, given with meals. Increase the dose in increments of 500 mg weekly or 850 mg every 2 weeks on the basis of glycemic control and tolerability, up to a maximum dose of 2550 mg per day, given in divided doses. Doses above 2000 mg may be better tolerated given 3 times a day with meals.\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-b45819e465d8fddf255d\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-99fd1930149b726607de\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"2 DOSAGE AND ADMINISTRATION\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"2.2 Pediatric Dosage for Metformin Hydrochloride Tablets\", \"text\": \"The recommended starting dose of metformin hydrochloride tablets for pediatric patients 10 years of age and older is 500 mg orally twice a day, given with meals. Increase dosage in increments of 500 mg weekly on the basis of glycemic control and tolerability, up to a maximum of 2000 mg per day, given in divided doses twice daily.\", \"original_en\": \"The recommended starting dose of metformin hydrochloride tablets for pediatric patients 10 years of age and older is 500 mg orally twice a day, given with meals. Increase dosage in increments of 500 mg weekly on the basis of glycemic control and tolerability, up to a maximum of 2000 mg per day, given in divided doses twice daily.\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"1e1826cebd7a94a71206c892d4fcfe1659cb41243135fa1cecc47cbc64364dbe\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"dosage\", \"rule_id\": \"metformin-v43-99fd1930149b726607de\", \"source_chunk_ids\": [\"metformin-v43-99fd1930149b726607de\"], \"drug_ids\": [\"metformin\"], \"type\": \"dosage\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"The recommended starting dose of metformin hydrochloride tablets for pediatric patients 10 years of age and older is 500 mg orally twice a day, given with meals. Increase dosage in increments of 500 mg weekly on the basis of glycemic control and tolerability, up to a maximum of 2000 mg per day, given in divided doses twice daily.\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-99fd1930149b726607de\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-7a9205cb56881460e149\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"2 DOSAGE AND ADMINISTRATION\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"2.3 Recommendations for Use in Renal Impairment\", \"text\": \"Assess renal function prior to initiation of metformin hydrochloride tablets and periodically thereafter. Metformin hydrochloride tablets are contraindicated in patients with an estimated glomerular filtration rate (eGFR) below 30 mL/minute/1.73 m 2 . Initiation of metformin hydrochloride tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended. In patients taking metformin hydrochloride tablets whose eGFR later falls below 45 mL/min/1.73 m 2 , assess the benefit risk of continuing therapy. Discontinue metformin hydrochloride tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].\", \"original_en\": \"Assess renal function prior to initiation of metformin hydrochloride tablets and periodically thereafter. Metformin hydrochloride tablets are contraindicated in patients with an estimated glomerular filtration rate (eGFR) below 30 mL/minute/1.73 m 2 . Initiation of metformin hydrochloride tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended. In patients taking metformin hydrochloride tablets whose eGFR later falls below 45 mL/min/1.73 m 2 , assess the benefit risk of continuing therapy. Discontinue metformin hydrochloride tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"8ee971f4dbffc409cc8b26ea5bb772a5ff718b48c634420c5f4604e2b8ce54b3\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"dosage\", \"rule_id\": \"metformin-v43-7a9205cb56881460e149\", \"source_chunk_ids\": [\"metformin-v43-7a9205cb56881460e149\"], \"drug_ids\": [\"metformin\"], \"type\": \"dosage\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"Assess renal function prior to initiation of metformin hydrochloride tablets and periodically thereafter. Metformin hydrochloride tablets are contraindicated in patients with an estimated glomerular filtration rate (eGFR) below 30 mL/minute/1.73 m 2 . Initiation of metformin hydrochloride tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended. In patients taking metformin hydrochloride tablets whose eGFR later falls below 45 mL/min/1.73 m 2 , assess the benefit risk of continuing therapy. Discontinue metformin hydrochloride tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-7a9205cb56881460e149\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-0a9e25e71e45e8a3fff3\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"2 DOSAGE AND ADMINISTRATION\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"2.4 Discontinuation for Iodinated Contrast Imaging Procedures\", \"text\": \"Discontinue metformin hydrochloride tablets at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of liver disease, alcoholism, or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure; restart metformin hydrochloride tablets if renal function is stable.\", \"original_en\": \"Discontinue metformin hydrochloride tablets at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of liver disease, alcoholism, or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure; restart metformin hydrochloride tablets if renal function is stable.\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"21ad7bfda7632118ee95ef525ed73a563d0d8ee4318b4a906b3a0c39e6ad3861\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"dosage\", \"rule_id\": \"metformin-v43-0a9e25e71e45e8a3fff3\", \"source_chunk_ids\": [\"metformin-v43-0a9e25e71e45e8a3fff3\"], \"drug_ids\": [\"metformin\"], \"type\": \"dosage\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"Discontinue metformin hydrochloride tablets at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of liver disease, alcoholism, or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure; restart metformin hydrochloride tablets if renal function is stable.\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-0a9e25e71e45e8a3fff3\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-1db80b30fed2ffac0589\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"4 CONTRAINDICATIONS\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"4 CONTRAINDICATIONS\", \"text\": \"Metformin hydrochloride tablets are contraindicated in patients with:\", \"original_en\": \"Metformin hydrochloride tablets are contraindicated in patients with:\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"22cb1c811ea5cdbf441c2ec38ad41b3188cbb2431939a6ea13af513a649a5a58\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"contraindication\", \"rule_id\": \"metformin-v43-1db80b30fed2ffac0589\", \"source_chunk_ids\": [\"metformin-v43-1db80b30fed2ffac0589\"], \"drug_ids\": [\"metformin\"], \"type\": \"contraindication\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"Metformin hydrochloride tablets are contraindicated in patients with:\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-1db80b30fed2ffac0589\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-2484a556e68c3c0c2f5a\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"4 CONTRAINDICATIONS\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"4 CONTRAINDICATIONS\", \"text\": \"Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ]. Hypersensitivity to metformin. Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.\", \"original_en\": \"Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ]. Hypersensitivity to metformin. Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"44d3b0e25b93295e3ed2d9de4c713d5370a04f51e85aaa8741c33d4179844ffb\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"contraindication\", \"rule_id\": \"metformin-v43-2484a556e68c3c0c2f5a\", \"source_chunk_ids\": [\"metformin-v43-2484a556e68c3c0c2f5a\"], \"drug_ids\": [\"metformin\"], \"type\": \"contraindication\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ]. Hypersensitivity to metformin. Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-2484a556e68c3c0c2f5a\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-482019b55ce23e767139\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"5 WARNINGS AND PRECAUTIONS\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"5.1 Lactic Acidosis\", \"text\": \"There have been postmarketing cases of metformin-associated lactic acidosis, including fatal cases. These cases had a subtle onset and were accompanied by nonspecific symptoms such as malaise, myalgias, abdominal pain, respiratory distress, or increased somnolence; however, hypotension and resistant bradyarrhythmias have occurred with severe acidosis. Metformin-associated lactic acidosis was characterized by elevated blood lactate concentrations (>5 mmol/L), anion gap acidosis (without evidence of ketonuria or ketonemia), and an increased lactate: pyruvate ratio; metformin plasma levels were generally >5 mcg/mL. Metformin decreases liver uptake of lactate increasing lactate blood levels which may increase the risk of lactic acidosis, especially in patients at risk.\", \"original_en\": \"There have been postmarketing cases of metformin-associated lactic acidosis, including fatal cases. These cases had a subtle onset and were accompanied by nonspecific symptoms such as malaise, myalgias, abdominal pain, respiratory distress, or increased somnolence; however, hypotension and resistant bradyarrhythmias have occurred with severe acidosis. Metformin-associated lactic acidosis was characterized by elevated blood lactate concentrations (>5 mmol/L), anion gap acidosis (without evidence of ketonuria or ketonemia), and an increased lactate: pyruvate ratio; metformin plasma levels were generally >5 mcg/mL. Metformin decreases liver uptake of lactate increasing lactate blood levels which may increase the risk of lactic acidosis, especially in patients at risk.\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"1bb2114e2ef44da0a2ff1116b224092b85797c11350d3255e221207d6aca727d\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"warning\", \"rule_id\": \"metformin-v43-482019b55ce23e767139\", \"source_chunk_ids\": [\"metformin-v43-482019b55ce23e767139\"], \"drug_ids\": [\"metformin\"], \"type\": \"warning\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"There have been postmarketing cases of metformin-associated lactic acidosis, including fatal cases. These cases had a subtle onset and were accompanied by nonspecific symptoms such as malaise, myalgias, abdominal pain, respiratory distress, or increased somnolence; however, hypotension and resistant bradyarrhythmias have occurred with severe acidosis. Metformin-associated lactic acidosis was characterized by elevated blood lactate concentrations (>5 mmol/L), anion gap acidosis (without evidence of ketonuria or ketonemia), and an increased lactate: pyruvate ratio; metformin plasma levels were generally >5 mcg/mL. Metformin decreases liver uptake of lactate increasing lactate blood levels which may increase the risk of lactic acidosis, especially in patients at risk.\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-482019b55ce23e767139\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-a4e6f1d0b7e1ab73eb54\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"5 WARNINGS AND PRECAUTIONS\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"5.1 Lactic Acidosis\", \"text\": \"If metformin-associated lactic acidosis is suspected, general supportive measures should be instituted promptly in a hospital setting, along with immediate discontinuation of metformin hydrochloride. In metformin hydrochloride treated patients with a diagnosis or strong suspicion of lactic acidosis, prompt hemodialysis is recommended to correct the acidosis and remove accumulated metformin (metformin hydrochloride is dialyzable with a clearance of up to 170 mL/min under good hemodynamic conditions). Hemodialysis has often resulted in reversal of symptoms and recovery.\", \"original_en\": \"If metformin-associated lactic acidosis is suspected, general supportive measures should be instituted promptly in a hospital setting, along with immediate discontinuation of metformin hydrochloride. In metformin hydrochloride treated patients with a diagnosis or strong suspicion of lactic acidosis, prompt hemodialysis is recommended to correct the acidosis and remove accumulated metformin (metformin hydrochloride is dialyzable with a clearance of up to 170 mL/min under good hemodynamic conditions). Hemodialysis has often resulted in reversal of symptoms and recovery.\", \"translation_ru\": null, \"translation_status\": \"pending_review\", \"content_hash\": \"871c5b4f6f591e78665cf4708dd17ac3ef1adea8b1682e0f4b108899e48afcbe\", \"ingredient_ids\": [\"metformin\"], \"form\": \"TABLET, FILM COATED\", \"route\": \"ORAL\", \"jurisdiction\": \"US\", \"category\": \"warning\", \"rule_id\": \"metformin-v43-a4e6f1d0b7e1ab73eb54\", \"source_chunk_ids\": [\"metformin-v43-a4e6f1d0b7e1ab73eb54\"], \"drug_ids\": [\"metformin\"], \"type\": \"warning\", \"mentioned_drug_ids\": [\"metformin\"], \"source_facts\": {\"exact_source_text\": \"If metformin-associated lactic acidosis is suspected, general supportive measures should be instituted promptly in a hospital setting, along with immediate discontinuation of metformin hydrochloride. In metformin hydrochloride treated patients with a diagnosis or strong suspicion of lactic acidosis, prompt hemodialysis is recommended to correct the acidosis and remove accumulated metformin (metformin hydrochloride is dialyzable with a clearance of up to 170 mL/min under good hemodynamic conditions). Hemodialysis has often resulted in reversal of symptoms and recovery.\"}, \"provenance\": {\"source_chunk_ids\": [\"metformin-v43-a4e6f1d0b7e1ab73eb54\"], \"source_version\": \"43\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\"}}, {\"id\": \"metformin-v43-083350ade108bcb45193\", \"doc_id\": \"metformin\", \"source_url\": \"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43\", \"source_section\": \"5 WARNINGS AND PRECAUTIONS\", \"source_version\": \"43\", \"date\": \"20260921\", \"status\": \"active\", \"title\": \"5.1 Lactic Acidosis\", \"text\": \"Educate patients and their families about the symptoms of lactic acidosis and, if these symptoms occur, instruct them to discontinue metformin hydrochloride and report these symptoms to their healthcare [TRUNCATED]",
+              "type": "text"
+            }
+          ],
+          "isError": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1398 @@
+[
+  {
+    "id": "atorvastatin-v1-1b66154f59789d14e64c",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.1 Important Dosage Information",
+    "text": "• Take atorvastatin calcium tablets orally once daily at any time of the day, with or without food. • Assess LDL-C when clinically appropriate, as early as 4 weeks after initiating atorvastatin calcium tablets, and adjust the dosage if necessary.",
+    "original_en": "• Take atorvastatin calcium tablets orally once daily at any time of the day, with or without food. • Assess LDL-C when clinically appropriate, as early as 4 weeks after initiating atorvastatin calcium tablets, and adjust the dosage if necessary.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "46c4b23fb9813bd8068f8047123bc51f65c048dd7f1ac53f0a9697a9e4a4385f",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-5f2ce0695dc31dda7d12",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.1 Important Dosage Information",
+    "text": "• If a dose is missed, advise patients not to take the missed dose and resume with the next scheduled dose.",
+    "original_en": "• If a dose is missed, advise patients not to take the missed dose and resume with the next scheduled dose.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "2b8d375cea8275b9e905595ee682f02011cf577ab309c99281981cd78998d270",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-dfa2b3f6e97fb32c76f7",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.2 Recommended Dosage in Adult Patients",
+    "text": "The recommended starting dosage of atorvastatin calcium tablets is 10 mg to 20 mg once daily. The dosage range is 10 mg to 80 mg once daily. Patients who require reduction in LDL-C greater than 45% may be started at 40 mg once daily.",
+    "original_en": "The recommended starting dosage of atorvastatin calcium tablets is 10 mg to 20 mg once daily. The dosage range is 10 mg to 80 mg once daily. Patients who require reduction in LDL-C greater than 45% may be started at 40 mg once daily.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "ceaa9764f9d7b0cc99a00d38ba5f9b2519c4d18ed2752954c9906e2df7878947",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-2d254ddf82fbd4825a36",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.3 Recommended Dosage in Pediatric Patients 10 Years of Age and Older with HeFH",
+    "text": "The recommended starting dosage of atorvastatin calcium tablets is 10 mg once daily. The dosage range is 10 mg to 20 mg once daily.",
+    "original_en": "The recommended starting dosage of atorvastatin calcium tablets is 10 mg once daily. The dosage range is 10 mg to 20 mg once daily.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "8479156c71fef7fe5a27b06f33ba8dd37070ccbdf73f68853016ed77d873e74c",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-0cd6b2356d03fade88cd",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.4 Recommended Dosage in Pediatric Patients 10 Years of Age and Older with HoFH",
+    "text": "The recommended starting dosage of atorvastatin calcium tablets is 10 mg to 20 mg once daily. The dosage range is 10 mg to 80 mg once daily.",
+    "original_en": "The recommended starting dosage of atorvastatin calcium tablets is 10 mg to 20 mg once daily. The dosage range is 10 mg to 80 mg once daily.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "3fda585de553ec1a539242a4e029490868a44f68ea3263f905c688f71cce2624",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-b3d7fb8d502dccf8c8bc",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.5 Dosage Modifications Due to Drug Interactions",
+    "text": "Concomitant use of atorvastatin calcium tablets with the following drugs requires dosage modification of atorvastatin calcium tablets [see Warnings and Precautions (5.1) and Drug Interactions (7.1) ].",
+    "original_en": "Concomitant use of atorvastatin calcium tablets with the following drugs requires dosage modification of atorvastatin calcium tablets [see Warnings and Precautions (5.1) and Drug Interactions (7.1) ].",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "a273938b39e6666e9fb64698b83b572e6c2daec51601d5d6b7af8d8b687f8f70",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-6241663045e33934c4b0",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.5 Dosage Modifications Due to Drug Interactions",
+    "text": "Anti-Viral Medications",
+    "original_en": "Anti-Viral Medications",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "6cab02da4db24548052c7ea4da169093a7bf2ea7571c81430ec64f4cc91673bd",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-3002820e2567ede43eca",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.5 Dosage Modifications Due to Drug Interactions",
+    "text": "• In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin calcium tablets 20 mg once daily. • In patients taking nelfinavir, do not exceed atorvastatin calcium tablets 40 mg once daily.",
+    "original_en": "• In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin calcium tablets 20 mg once daily. • In patients taking nelfinavir, do not exceed atorvastatin calcium tablets 40 mg once daily.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "cd5653ff8c0592f041e0db992c382755884705ef3f0a51cda4f432fd0444a634",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-2ac2149a30c18b864253",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.5 Dosage Modifications Due to Drug Interactions",
+    "text": "Select Azole Antifungals or Macrolide Antibiotics",
+    "original_en": "Select Azole Antifungals or Macrolide Antibiotics",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "df2a3dae3002d1c2eb72d0b982ba8920d65da67763274ed9926e65f35802564c",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-a6d5a91c96f753c68d6d",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.5 Dosage Modifications Due to Drug Interactions",
+    "text": "• In patients taking clarithromycin or itraconazole, do not exceed atorvastatin calcium tablets 20 mg once daily.",
+    "original_en": "• In patients taking clarithromycin or itraconazole, do not exceed atorvastatin calcium tablets 20 mg once daily.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "10e0f0cca196a2b1bf3910b7944535b04211bad334176160aaeb98272ed0574c",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-e8eb2c1c7c740c122fb9",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "2.5 Dosage Modifications Due to Drug Interactions",
+    "text": "For additional recommendations regarding concomitant use of atorvastatin calcium tablets with other anti-viral medications, azole antifungals or macrolide antibiotics, see Drug Interactions (7.1) .",
+    "original_en": "For additional recommendations regarding concomitant use of atorvastatin calcium tablets with other anti-viral medications, azole antifungals or macrolide antibiotics, see Drug Interactions (7.1) .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "1dc7ac92fd4649b1b6bcd4fc94d8b43ecc1638a8ac1ef6029f63093fc4ba02bc",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "atorvastatin-v1-2a515b93b48c2a001686",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "4 CONTRAINDICATIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "4 CONTRAINDICATIONS",
+    "text": "• Acute liver failure or decompensated cirrhosis [see Warnings and Precautions (5.3) ] • Hypersensitivity to atorvastatin or any excipients in atorvastatin calcium tablets. Hypersensitivity reactions, including anaphylaxis, angioneurotic edema, erythema multiforme, Stevens-Johnson syndrome, and toxic epidermal necrolysis, have been reported [see Adverse Reactions (6.2) ] .",
+    "original_en": "• Acute liver failure or decompensated cirrhosis [see Warnings and Precautions (5.3) ] • Hypersensitivity to atorvastatin or any excipients in atorvastatin calcium tablets. Hypersensitivity reactions, including anaphylaxis, angioneurotic edema, erythema multiforme, Stevens-Johnson syndrome, and toxic epidermal necrolysis, have been reported [see Adverse Reactions (6.2) ] .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "729fe39b098a6c6c69b0cf2884d320fe5edb120185165073434eb6d852dd7563",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "contraindication"
+  },
+  {
+    "id": "atorvastatin-v1-faef5b40f8aa2f855aa0",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Atorvastatin may cause myopathy (muscle pain, tenderness, or weakness associated with elevated creatine kinase [CK]) and rhabdomyolysis. Acute kidney injury secondary to myoglobinuria and rare fatalities have occurred as a result of rhabdomyolysis in patients treated with statins, including atorvastatin.",
+    "original_en": "Atorvastatin may cause myopathy (muscle pain, tenderness, or weakness associated with elevated creatine kinase [CK]) and rhabdomyolysis. Acute kidney injury secondary to myoglobinuria and rare fatalities have occurred as a result of rhabdomyolysis in patients treated with statins, including atorvastatin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "08806d03a56427bbd055160dd98eadeb977099add7d4eadd3f2261e243186e6c",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-16a2004c5e88ef9f4c50",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Risk Factors for Myopathy",
+    "original_en": "Risk Factors for Myopathy",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "128c3eb9bbd656cb70fa8ed3954d7dcc3d045689158a8eb7233c04c150a3563a",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-84c8f2844232735e0665",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Risk factors for myopathy include age 65 years or greater, uncontrolled hypothyroidism, renal impairment, concomitant use with certain other drugs (including other lipid-lowering therapies), and higher atorvastatin dosage [see Drug Interactions (7.1) and Use in Specific Populations (8.5, 8.6) ] .",
+    "original_en": "Risk factors for myopathy include age 65 years or greater, uncontrolled hypothyroidism, renal impairment, concomitant use with certain other drugs (including other lipid-lowering therapies), and higher atorvastatin dosage [see Drug Interactions (7.1) and Use in Specific Populations (8.5, 8.6) ] .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "5a230d2098d32dc686de4e7c9a68d9f445c6b4fe65ec5c4d3951aee9b936677d",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-2a75e8831adf749f3551",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Steps to Prevent or Reduce the Risk of Myopathy and Rhabdomyolysis",
+    "original_en": "Steps to Prevent or Reduce the Risk of Myopathy and Rhabdomyolysis",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "5c69c70129cadf299fccd9a08f01bd8d7dbdab0956016c5a3928987728e0aff2",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-c265ad901152372ae21d",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Atorvastatin exposure may be increased by drug interactions due to inhibition of cytochrome P450 enzyme 3A4 (CYP3A4) and/or transporters (e.g., breast cancer resistant protein [BCRP], organic anion-transporting polypeptide [OATP1B1/OATP1B3] and P-glycoprotein [P-gp]), resulting in an increased risk of myopathy and rhabdomyolysis. Concomitant use of cyclosporine, gemfibrozil, tipranavir plus ritonavir, or glecaprevir plus pibrentasvir with atorvastatin is not recommended. Atorvastatin dosage modifications are recommended for patients taking certain anti-viral, azole antifungals, or macrolide antibiotic medications [see Dosage and Administration (2.5) ] . Cases of myopathy/rhabdomyolysis have been reported with atorvastatin co-administered with lipid modifying doses (>1 gram/day) of niacin, fibrates, colchicine, and ledipasvir plus sofosbuvir [see Adverse Reactions (6.1) ] . Consider if the benefit of use of these products outweighs the increased risk of myopathy and rhabdomyolysis [see Drug Interactions (7.1) ] .",
+    "original_en": "Atorvastatin exposure may be increased by drug interactions due to inhibition of cytochrome P450 enzyme 3A4 (CYP3A4) and/or transporters (e.g., breast cancer resistant protein [BCRP], organic anion-transporting polypeptide [OATP1B1/OATP1B3] and P-glycoprotein [P-gp]), resulting in an increased risk of myopathy and rhabdomyolysis. Concomitant use of cyclosporine, gemfibrozil, tipranavir plus ritonavir, or glecaprevir plus pibrentasvir with atorvastatin is not recommended. Atorvastatin dosage modifications are recommended for patients taking certain anti-viral, azole antifungals, or macrolide antibiotic medications [see Dosage and Administration (2.5) ] . Cases of myopathy/rhabdomyolysis have been reported with atorvastatin co-administered with lipid modifying doses (>1 gram/day) of niacin, fibrates, colchicine, and ledipasvir plus sofosbuvir [see Adverse Reactions (6.1) ] . Consider if the benefit of use of these products outweighs the increased risk of myopathy and rhabdomyolysis [see Drug Interactions (7.1) ] .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "1ad97340f171ecf6022224cef7b94988ea16bd99820b8e144d9b27edaaeae73e",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-0698ebe39d95fb79e8ee",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Concomitant intake of large quantities, more than 1.2 liters daily, of grapefruit juice is not recommended in patients taking atorvastatin [see Drug Interactions (7.1) ] .",
+    "original_en": "Concomitant intake of large quantities, more than 1.2 liters daily, of grapefruit juice is not recommended in patients taking atorvastatin [see Drug Interactions (7.1) ] .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "8b332a72fe19b79f6917f71d1a7da236e79268839a99623885b3721930cb1155",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-d0e49918779e07c1f7df",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Discontinue atorvastatin if markedly elevated CK levels occur or if myopathy is either diagnosed or suspected. Muscle symptoms and CK elevations may resolve if atorvastatin is discontinued. Temporarily discontinue atorvastatin in patients experiencing an acute or serious condition at high risk of developing renal failure secondary to rhabdomyolysis (e.g., sepsis; shock; severe hypovolemia; major surgery; trauma; severe metabolic, endocrine, or electrolyte disorders; or uncontrolled epilepsy).",
+    "original_en": "Discontinue atorvastatin if markedly elevated CK levels occur or if myopathy is either diagnosed or suspected. Muscle symptoms and CK elevations may resolve if atorvastatin is discontinued. Temporarily discontinue atorvastatin in patients experiencing an acute or serious condition at high risk of developing renal failure secondary to rhabdomyolysis (e.g., sepsis; shock; severe hypovolemia; major surgery; trauma; severe metabolic, endocrine, or electrolyte disorders; or uncontrolled epilepsy).",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "515aec6bb2248beb97935348e000ad9c8549e55201c07a5b7497e6359fd71d45",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-495773b886a1af68928c",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.1 Myopathy and Rhabdomyolysis",
+    "text": "Inform patients of the risk of myopathy and rhabdomyolysis when starting or increasing the atorvastatin dosage. Instruct patients to promptly report any unexplained muscle pain, tenderness or weakness, particularly if accompanied by malaise or fever.",
+    "original_en": "Inform patients of the risk of myopathy and rhabdomyolysis when starting or increasing the atorvastatin dosage. Instruct patients to promptly report any unexplained muscle pain, tenderness or weakness, particularly if accompanied by malaise or fever.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "39b5c4c72c495de584c4e771d18b4362df3c306c9319e8e4b200b9dfc7dd8964",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-397d056a3d9acc070813",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.2 Immune-Mediated Necrotizing Myopathy",
+    "text": "There have been rare reports of immune-mediated necrotizing myopathy (IMNM), an autoimmune myopathy, associated with statin use, including reports of recurrence when the same or a different statin was administered. IMNM is characterized by proximal muscle weakness and elevated serum creatine kinase that persists despite discontinuation of statin treatment; positive anti-HMG CoA reductase antibody; muscle biopsy showing necrotizing myopathy; and improvement with immunosuppressive agents. Additional neuromuscular and serologic testing may be necessary. Treatment with immunosuppressive agents may be required. Discontinue atorvastatin if IMNM is suspected.",
+    "original_en": "There have been rare reports of immune-mediated necrotizing myopathy (IMNM), an autoimmune myopathy, associated with statin use, including reports of recurrence when the same or a different statin was administered. IMNM is characterized by proximal muscle weakness and elevated serum creatine kinase that persists despite discontinuation of statin treatment; positive anti-HMG CoA reductase antibody; muscle biopsy showing necrotizing myopathy; and improvement with immunosuppressive agents. Additional neuromuscular and serologic testing may be necessary. Treatment with immunosuppressive agents may be required. Discontinue atorvastatin if IMNM is suspected.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "b2015e75482b5db3c4db5a1ee4753f968a23233a7f4d4b82ea161cc32bacc371",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-f21afeaef1fc01dfc27f",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.3 Hepatic Dysfunction",
+    "text": "Increases in serum transaminases have been reported with use of atorvastatin [see Adverse Reactions (6.1) ]. In most cases, these changes appeared soon after initiation, were transient, were not accompanied by symptoms, and resolved or improved on continued therapy or after a brief interruption in therapy. Persistent increases to more than three times the ULN in serum transaminases have occurred in approximately 0.7% of patients receiving atorvastatin in clinical trials. There have been rare postmarketing reports of fatal and non-fatal hepatic failure in patients taking statins, including atorvastatin.",
+    "original_en": "Increases in serum transaminases have been reported with use of atorvastatin [see Adverse Reactions (6.1) ]. In most cases, these changes appeared soon after initiation, were transient, were not accompanied by symptoms, and resolved or improved on continued therapy or after a brief interruption in therapy. Persistent increases to more than three times the ULN in serum transaminases have occurred in approximately 0.7% of patients receiving atorvastatin in clinical trials. There have been rare postmarketing reports of fatal and non-fatal hepatic failure in patients taking statins, including atorvastatin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "db6605991b69e3b76d0867a9db4b3426b5bd7462dbf361b8d8aba35aeedb57db",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-e21c141a44710541c4f7",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.3 Hepatic Dysfunction",
+    "text": "Patients who consume substantial quantities of alcohol and/or have a history of liver disease may be at increased risk for hepatic injury [see Use in Specific Populations (8.7) ] .",
+    "original_en": "Patients who consume substantial quantities of alcohol and/or have a history of liver disease may be at increased risk for hepatic injury [see Use in Specific Populations (8.7) ] .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "b5f03e2060aeae47f306dda53329c0eafcd9a12e63abc18dadbcf1f45142e1bb",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-577bb1c447824ef62f73",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.3 Hepatic Dysfunction",
+    "text": "Consider liver enzyme testing before atorvastatin initiation and when clinically indicated thereafter. Atorvastatin is contraindicated in patients with acute liver failure or decompensated cirrhosis [see Contraindications (4) ] . If serious hepatic injury with clinical symptoms and/or hyperbilirubinemia or jaundice occurs, promptly discontinue atorvastatin.",
+    "original_en": "Consider liver enzyme testing before atorvastatin initiation and when clinically indicated thereafter. Atorvastatin is contraindicated in patients with acute liver failure or decompensated cirrhosis [see Contraindications (4) ] . If serious hepatic injury with clinical symptoms and/or hyperbilirubinemia or jaundice occurs, promptly discontinue atorvastatin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "14bd0c8ed09698f2ad1d9793cb16b6eff81534bdeb5c545f564baf7dc81642b8",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-37f6366b9e2007ec8ab9",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.4 Increases in HbA1c and Fasting Serum Glucose Levels",
+    "text": "Increases in HbA1c and fasting serum glucose levels have been reported with statins, including atorvastatin. Optimize lifestyle measures, including regular exercise, maintaining a healthy body weight, and making healthy food choices.",
+    "original_en": "Increases in HbA1c and fasting serum glucose levels have been reported with statins, including atorvastatin. Optimize lifestyle measures, including regular exercise, maintaining a healthy body weight, and making healthy food choices.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "59a4c1f00d205dde3142719de9ac5016a8f6535693d02020940717c43a8cb2b8",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-b6cf3a695a48c676c2bd",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "5.5 Increased Risk of Hemorrhagic Stroke in Patients on Atorvastatin 80 mg with Recent Hemorrhagic Stroke",
+    "text": "In a post-hoc analysis of the Stroke Prevention by Aggressive Reduction in Cholesterol Levels (SPARCL) trial where 2,365 adult patients, without CHD who had a stroke or TIA within the preceding 6 months, were treated with atorvastatin 80 mg, a higher incidence of hemorrhagic stroke was seen in the atorvastatin 80 mg group compared to placebo (55, 2.3% atorvastatin vs. 33, 1.4% placebo; HR: 1.68, 95% CI: 1.09, 2.59; p=0.0168). The incidence of fatal hemorrhagic stroke was similar across treatment groups (17 vs. 18 for the atorvastatin and placebo groups, respectively). The incidence of non-fatal hemorrhagic stroke was significantly higher in the atorvastatin group (38, 1.6%) as compared to the placebo group (16, 0.7%). Some baseline characteristics, including hemorrhagic and lacunar stroke on study entry, were associated with a higher incidence of hemorrhagic stroke in the atorvastatin group [see Adverse Reactions (6.1) ] . Consider the risk/benefit of use of atorvastatin 80 mg in patients with recent hemorrhagic stroke.",
+    "original_en": "In a post-hoc analysis of the Stroke Prevention by Aggressive Reduction in Cholesterol Levels (SPARCL) trial where 2,365 adult patients, without CHD who had a stroke or TIA within the preceding 6 months, were treated with atorvastatin 80 mg, a higher incidence of hemorrhagic stroke was seen in the atorvastatin 80 mg group compared to placebo (55, 2.3% atorvastatin vs. 33, 1.4% placebo; HR: 1.68, 95% CI: 1.09, 2.59; p=0.0168). The incidence of fatal hemorrhagic stroke was similar across treatment groups (17 vs. 18 for the atorvastatin and placebo groups, respectively). The incidence of non-fatal hemorrhagic stroke was significantly higher in the atorvastatin group (38, 1.6%) as compared to the placebo group (16, 0.7%). Some baseline characteristics, including hemorrhagic and lacunar stroke on study entry, were associated with a higher incidence of hemorrhagic stroke in the atorvastatin group [see Adverse Reactions (6.1) ] . Consider the risk/benefit of use of atorvastatin 80 mg in patients with recent hemorrhagic stroke.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "c1efaa9fa20fda8e86e942745a29949616e930a6a0d6281235df0eef5f1d99a3",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "atorvastatin-v1-c93a56fb6274d6b8a7b4",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Atorvastatin is a substrate of CYP3A4 and transporters (e.g., OATP1B1/1B3, P-gp, or BCRP). Atorvastatin plasma levels can be significantly increased with concomitant administration of inhibitors of CYP3A4 and transporters. Table 2 includes a list of drugs that may increase exposure to atorvastatin and may increase the risk of myopathy and rhabdomyolysis when used concomitantly and instructions for preventing or managing them [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ].",
+    "original_en": "Atorvastatin is a substrate of CYP3A4 and transporters (e.g., OATP1B1/1B3, P-gp, or BCRP). Atorvastatin plasma levels can be significantly increased with concomitant administration of inhibitors of CYP3A4 and transporters. Table 2 includes a list of drugs that may increase exposure to atorvastatin and may increase the risk of myopathy and rhabdomyolysis when used concomitantly and instructions for preventing or managing them [see Warnings and Precautions (5.1) and Clinical Pharmacology (12.3) ].",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "edb487df2ab8bbd13ee8788845bb142a42b9a43ba488f43cb8f22a11428fbf4f",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction"
+  },
+  {
+    "id": "atorvastatin-v1-31280f756633419d3a7b",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Cyclosporine or Gemfibrozil\nClinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin and cyclosporine, an inhibitor of CYP3A4 and OATP1B1 [see Clinical Pharmacology (12.3) ]. Gemfibrozil may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with atorvastatin.\nIntervention: | Concomitant use of cyclosporine or gemfibrozil with atorvastatin is not recommended.",
+    "original_en": "Cyclosporine or Gemfibrozil\nClinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin and cyclosporine, an inhibitor of CYP3A4 and OATP1B1 [see Clinical Pharmacology (12.3) ]. Gemfibrozil may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with atorvastatin.\nIntervention: | Concomitant use of cyclosporine or gemfibrozil with atorvastatin is not recommended.",
+    "translation_ru": "Циклоспорин или гемфиброзил. Клиническое влияние: концентрация аторвастатина в плазме значительно повышалась при совместном применении аторвастатина и циклоспорина — ингибитора CYP3A4 и OATP1B1 [см. «Клиническая фармакология», 12.3]. Гемфиброзил может вызывать миопатию при самостоятельном применении. Риск миопатии и рабдомиолиза повышается при совместном применении циклоспорина или гемфиброзила с аторвастатином. Положение инструкции: совместное применение циклоспорина или гемфиброзила с аторвастатином не рекомендуется.",
+    "translation_status": "editorial_translation",
+    "content_hash": "3851c1d03a7e6f950ef6c0c396dc5ecff5a15bb76724c4b05284b113d575634c",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-05509932d8ed",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r0",
+        "cells": [
+          "Cyclosporine or Gemfibrozil"
+        ],
+        "exact_text": "Cyclosporine or Gemfibrozil"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r1",
+        "cells": [
+          "Clinical Impact:",
+          "Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin and cyclosporine, an inhibitor of CYP3A4 and OATP1B1 [see Clinical Pharmacology (12.3) ]. Gemfibrozil may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with atorvastatin."
+        ],
+        "exact_text": "Clinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin and cyclosporine, an inhibitor of CYP3A4 and OATP1B1 [see Clinical Pharmacology (12.3) ]. Gemfibrozil may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of cyclosporine or gemfibrozil with atorvastatin."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r2",
+        "cells": [
+          "Intervention:",
+          "Concomitant use of cyclosporine or gemfibrozil with atorvastatin is not recommended."
+        ],
+        "exact_text": "Intervention: | Concomitant use of cyclosporine or gemfibrozil with atorvastatin is not recommended."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-05509932d8ed"
+  },
+  {
+    "id": "atorvastatin-v1-4d78f42494c0e144681f",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Anti-Viral Medications\nClinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with many anti-viral medications, which are inhibitors of CYP3A4 and/or transporters (e.g., BCRP, OATP1B1/1B3, P-gp, MRP2, and/or OAT2) [see Clinical Pharmacology (12.3) ]. Cases of myopathy and rhabdomyolysis have been reported with concomitant use of ledipasvir plus sofosbuvir with atorvastatin.\nIntervention: | Concomitant use of tipranavir plus ritonavir or glecaprevir plus pibrentasvir with atorvastatinis not recommended. In patients taking lopinavir plus ritonavir, or simeprevir, consider the risk/benefit of concomitant use with atorvastatin. In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin 20 mg. In patients taking nelfinavir, do not exceed atorvastatin 40 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of ledipasvir plus sofosbuvir with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.\nExamples: | Tipranavir plus ritonavir, glecaprevir plus pibrentasvir, lopinavir plus ritonavir, simeprevir, saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir, letermovir, nelfinavir, and ledipasvir plus sofosbuvir.",
+    "original_en": "Anti-Viral Medications\nClinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with many anti-viral medications, which are inhibitors of CYP3A4 and/or transporters (e.g., BCRP, OATP1B1/1B3, P-gp, MRP2, and/or OAT2) [see Clinical Pharmacology (12.3) ]. Cases of myopathy and rhabdomyolysis have been reported with concomitant use of ledipasvir plus sofosbuvir with atorvastatin.\nIntervention: | Concomitant use of tipranavir plus ritonavir or glecaprevir plus pibrentasvir with atorvastatinis not recommended. In patients taking lopinavir plus ritonavir, or simeprevir, consider the risk/benefit of concomitant use with atorvastatin. In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin 20 mg. In patients taking nelfinavir, do not exceed atorvastatin 40 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of ledipasvir plus sofosbuvir with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.\nExamples: | Tipranavir plus ritonavir, glecaprevir plus pibrentasvir, lopinavir plus ritonavir, simeprevir, saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir, letermovir, nelfinavir, and ledipasvir plus sofosbuvir.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "1185366fbeb89b5b7d53dc5480a514f67874ba562e0d22658badf6e906b6af58",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-05509932d8ed",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r3",
+        "cells": [
+          "Anti-Viral Medications"
+        ],
+        "exact_text": "Anti-Viral Medications"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r4",
+        "cells": [
+          "Clinical Impact:",
+          "Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with many anti-viral medications, which are inhibitors of CYP3A4 and/or transporters (e.g., BCRP, OATP1B1/1B3, P-gp, MRP2, and/or OAT2) [see Clinical Pharmacology (12.3) ]. Cases of myopathy and rhabdomyolysis have been reported with concomitant use of ledipasvir plus sofosbuvir with atorvastatin."
+        ],
+        "exact_text": "Clinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with many anti-viral medications, which are inhibitors of CYP3A4 and/or transporters (e.g., BCRP, OATP1B1/1B3, P-gp, MRP2, and/or OAT2) [see Clinical Pharmacology (12.3) ]. Cases of myopathy and rhabdomyolysis have been reported with concomitant use of ledipasvir plus sofosbuvir with atorvastatin."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r5",
+        "cells": [
+          "Intervention:",
+          "Concomitant use of tipranavir plus ritonavir or glecaprevir plus pibrentasvir with atorvastatinis not recommended. In patients taking lopinavir plus ritonavir, or simeprevir, consider the risk/benefit of concomitant use with atorvastatin. In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin 20 mg. In patients taking nelfinavir, do not exceed atorvastatin 40 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of ledipasvir plus sofosbuvir with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+        ],
+        "exact_text": "Intervention: | Concomitant use of tipranavir plus ritonavir or glecaprevir plus pibrentasvir with atorvastatinis not recommended. In patients taking lopinavir plus ritonavir, or simeprevir, consider the risk/benefit of concomitant use with atorvastatin. In patients taking saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir or letermovir, do not exceed atorvastatin 20 mg. In patients taking nelfinavir, do not exceed atorvastatin 40 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of ledipasvir plus sofosbuvir with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r6",
+        "cells": [
+          "Examples:",
+          "Tipranavir plus ritonavir, glecaprevir plus pibrentasvir, lopinavir plus ritonavir, simeprevir, saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir, letermovir, nelfinavir, and ledipasvir plus sofosbuvir."
+        ],
+        "exact_text": "Examples: | Tipranavir plus ritonavir, glecaprevir plus pibrentasvir, lopinavir plus ritonavir, simeprevir, saquinavir plus ritonavir, darunavir plus ritonavir, fosamprenavir, fosamprenavir plus ritonavir, elbasvir plus grazoprevir, letermovir, nelfinavir, and ledipasvir plus sofosbuvir."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-05509932d8ed"
+  },
+  {
+    "id": "atorvastatin-v1-24a3b3cc8fad840a89e8",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Select Azole Antifungals or Macrolide Antibiotics\nClinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with select azole antifungals or macrolide antibiotics, due to inhibition of CYP3A4 and/or transporters [see Clinical Pharmacology (12.3) ].\nIntervention: | In patients taking clarithromycin or itraconazole, do not exceed atorvastatin 20 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of other azole antifungals or macrolide antibiotics with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.\nExamples: | Erythromycin, clarithromycin, itraconazole, ketoconazole, posaconazole, and voriconazole.",
+    "original_en": "Select Azole Antifungals or Macrolide Antibiotics\nClinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with select azole antifungals or macrolide antibiotics, due to inhibition of CYP3A4 and/or transporters [see Clinical Pharmacology (12.3) ].\nIntervention: | In patients taking clarithromycin or itraconazole, do not exceed atorvastatin 20 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of other azole antifungals or macrolide antibiotics with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.\nExamples: | Erythromycin, clarithromycin, itraconazole, ketoconazole, posaconazole, and voriconazole.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "2a44aecf965376da7a1968069d3089a91e367fd1b15a8c80de1bfa2c764c9d4a",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-05509932d8ed",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r7",
+        "cells": [
+          "Select Azole Antifungals or Macrolide Antibiotics"
+        ],
+        "exact_text": "Select Azole Antifungals or Macrolide Antibiotics"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r8",
+        "cells": [
+          "Clinical Impact:",
+          "Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with select azole antifungals or macrolide antibiotics, due to inhibition of CYP3A4 and/or transporters [see Clinical Pharmacology (12.3) ]."
+        ],
+        "exact_text": "Clinical Impact: | Atorvastatin plasma levels were significantly increased with concomitant administration of atorvastatin with select azole antifungals or macrolide antibiotics, due to inhibition of CYP3A4 and/or transporters [see Clinical Pharmacology (12.3) ]."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r9",
+        "cells": [
+          "Intervention:",
+          "In patients taking clarithromycin or itraconazole, do not exceed atorvastatin 20 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of other azole antifungals or macrolide antibiotics with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+        ],
+        "exact_text": "Intervention: | In patients taking clarithromycin or itraconazole, do not exceed atorvastatin 20 mg [see Dosage and Administration (2.5) ]. Consider the risk/benefit of concomitant use of other azole antifungals or macrolide antibiotics with atorvastatin. Monitor all patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r10",
+        "cells": [
+          "Examples:",
+          "Erythromycin, clarithromycin, itraconazole, ketoconazole, posaconazole, and voriconazole."
+        ],
+        "exact_text": "Examples: | Erythromycin, clarithromycin, itraconazole, ketoconazole, posaconazole, and voriconazole."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-05509932d8ed"
+  },
+  {
+    "id": "atorvastatin-v1-8a9810d6b9d629d9de8a",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Niacin\nClinical Impact: | Cases of myopathy and rhabdomyolysis have been observed with concomitant use of lipid modifying dosages of niacin (≥1 gram/day niacin) with atorvastatin.\nIntervention: | Consider if the benefit of using lipid modifying dosages of niacin concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.",
+    "original_en": "Niacin\nClinical Impact: | Cases of myopathy and rhabdomyolysis have been observed with concomitant use of lipid modifying dosages of niacin (≥1 gram/day niacin) with atorvastatin.\nIntervention: | Consider if the benefit of using lipid modifying dosages of niacin concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "19586263f0aeec943c51ed2ad3628b8fc4eb49cd1fc7db49b56140225ca6d839",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-05509932d8ed",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r11",
+        "cells": [
+          "Niacin"
+        ],
+        "exact_text": "Niacin"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r12",
+        "cells": [
+          "Clinical Impact:",
+          "Cases of myopathy and rhabdomyolysis have been observed with concomitant use of lipid modifying dosages of niacin (≥1 gram/day niacin) with atorvastatin."
+        ],
+        "exact_text": "Clinical Impact: | Cases of myopathy and rhabdomyolysis have been observed with concomitant use of lipid modifying dosages of niacin (≥1 gram/day niacin) with atorvastatin."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r13",
+        "cells": [
+          "Intervention:",
+          "Consider if the benefit of using lipid modifying dosages of niacin concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+        ],
+        "exact_text": "Intervention: | Consider if the benefit of using lipid modifying dosages of niacin concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-05509932d8ed"
+  },
+  {
+    "id": "atorvastatin-v1-6df0892c3c3bdf7c2b4d",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Fibrates (other than Gemfibrozil)\nClinical Impact: | Fibrates may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of fibrates with atorvastatin.\nIntervention: | Consider if the benefit of using fibrates concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.",
+    "original_en": "Fibrates (other than Gemfibrozil)\nClinical Impact: | Fibrates may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of fibrates with atorvastatin.\nIntervention: | Consider if the benefit of using fibrates concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "41b5e770eebc79fee952d98caea5d99ed7845f5667879ad181f8c39a741db17e",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-05509932d8ed",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r14",
+        "cells": [
+          "Fibrates (other than Gemfibrozil)"
+        ],
+        "exact_text": "Fibrates (other than Gemfibrozil)"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r15",
+        "cells": [
+          "Clinical Impact:",
+          "Fibrates may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of fibrates with atorvastatin."
+        ],
+        "exact_text": "Clinical Impact: | Fibrates may cause myopathy when given alone. The risk of myopathy and rhabdomyolysis is increased with concomitant use of fibrates with atorvastatin."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r16",
+        "cells": [
+          "Intervention:",
+          "Consider if the benefit of using fibrates concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+        ],
+        "exact_text": "Intervention: | Consider if the benefit of using fibrates concomitantly with atorvastatin outweighs the increased risk of myopathy and rhabdomyolysis. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-05509932d8ed"
+  },
+  {
+    "id": "atorvastatin-v1-a37faa98ab702041ca07",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Colchicine\nClinical Impact: | Cases of myopathy and rhabdomyolysis have been reported with concomitant use of colchicine with atorvastatin.\nIntervention: | Consider the risk/benefit of concomitant use of colchicine with atorvastatin. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.",
+    "original_en": "Colchicine\nClinical Impact: | Cases of myopathy and rhabdomyolysis have been reported with concomitant use of colchicine with atorvastatin.\nIntervention: | Consider the risk/benefit of concomitant use of colchicine with atorvastatin. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "7b6a09ebd017a78a6eaa58c991eeebce17200f6626685b34b52d2687e63c8b0e",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-05509932d8ed",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r17",
+        "cells": [
+          "Colchicine"
+        ],
+        "exact_text": "Colchicine"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r18",
+        "cells": [
+          "Clinical Impact:",
+          "Cases of myopathy and rhabdomyolysis have been reported with concomitant use of colchicine with atorvastatin."
+        ],
+        "exact_text": "Clinical Impact: | Cases of myopathy and rhabdomyolysis have been reported with concomitant use of colchicine with atorvastatin."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r19",
+        "cells": [
+          "Intervention:",
+          "Consider the risk/benefit of concomitant use of colchicine with atorvastatin. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+        ],
+        "exact_text": "Intervention: | Consider the risk/benefit of concomitant use of colchicine with atorvastatin. If concomitant use is decided, monitor patients for signs and symptoms of myopathy particularly during initiation of therapy and during upward dose titration of either drug."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-05509932d8ed"
+  },
+  {
+    "id": "atorvastatin-v1-7c29933144519bc893c2",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.1 Drug Interactions that may Increase the Risk of Myopathy and Rhabdomyolysis with Atorvastatin",
+    "text": "Grapefruit Juice\nClinical Impact: | Grapefruit juice consumption, especially excessive consumption, more than 1.2 liters/daily, can raise the plasma levels of atorvastatin and may increase the risk of myopathy and rhabdomyolysis.\nIntervention: | Avoid intake of large quantities of grapefruit juice, more than 1.2 liters daily, when taking atorvastatin.",
+    "original_en": "Grapefruit Juice\nClinical Impact: | Grapefruit juice consumption, especially excessive consumption, more than 1.2 liters/daily, can raise the plasma levels of atorvastatin and may increase the risk of myopathy and rhabdomyolysis.\nIntervention: | Avoid intake of large quantities of grapefruit juice, more than 1.2 liters daily, when taking atorvastatin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "371590c7287a6799e61ef48d3f084b7f1b8fb4364a0da1125c4e3e31cf03c915",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-05509932d8ed",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r20",
+        "cells": [
+          "Grapefruit Juice"
+        ],
+        "exact_text": "Grapefruit Juice"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r21",
+        "cells": [
+          "Clinical Impact:",
+          "Grapefruit juice consumption, especially excessive consumption, more than 1.2 liters/daily, can raise the plasma levels of atorvastatin and may increase the risk of myopathy and rhabdomyolysis."
+        ],
+        "exact_text": "Clinical Impact: | Grapefruit juice consumption, especially excessive consumption, more than 1.2 liters/daily, can raise the plasma levels of atorvastatin and may increase the risk of myopathy and rhabdomyolysis."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-05509932d8ed-r22",
+        "cells": [
+          "Intervention:",
+          "Avoid intake of large quantities of grapefruit juice, more than 1.2 liters daily, when taking atorvastatin."
+        ],
+        "exact_text": "Intervention: | Avoid intake of large quantities of grapefruit juice, more than 1.2 liters daily, when taking atorvastatin."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-05509932d8ed"
+  },
+  {
+    "id": "atorvastatin-v1-bf698d1528cdce5494aa",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.2 Drug Interactions that may Decrease Exposure to Atorvastatin",
+    "text": "Table 3 presents drug interactions that may decrease exposure to atorvastatin and instructions for preventing or managing them.",
+    "original_en": "Table 3 presents drug interactions that may decrease exposure to atorvastatin and instructions for preventing or managing them.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "674654f69abb3356e522f43742ed708f6a649a5dfe53da5b928c832118e1fffa",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction"
+  },
+  {
+    "id": "atorvastatin-v1-57050ee368f25943ecee",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.2 Drug Interactions that may Decrease Exposure to Atorvastatin",
+    "text": "Rifampin\nClinical Impact: | Concomitant administration of atorvastatin with rifampin, an inducer of cytochrome P450 3A4 and inhibitor of OATP1B1, can lead to variable reductions in plasma concentrations of atorvastatin. Due to the dual interaction mechanism of rifampin, delayed administration of atorvastatin after administration of rifampin has been associated with a significant reduction in atorvastatin plasma concentrations.\nIntervention: | Administer atorvastatin and rifampin simultaneously.",
+    "original_en": "Rifampin\nClinical Impact: | Concomitant administration of atorvastatin with rifampin, an inducer of cytochrome P450 3A4 and inhibitor of OATP1B1, can lead to variable reductions in plasma concentrations of atorvastatin. Due to the dual interaction mechanism of rifampin, delayed administration of atorvastatin after administration of rifampin has been associated with a significant reduction in atorvastatin plasma concentrations.\nIntervention: | Administer atorvastatin and rifampin simultaneously.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "b22ef3b6305c8a4720524f3f1461e9bc84f5924d10640c1e15170d57f9e34060",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-52f3331c0c3b",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-52f3331c0c3b-r0",
+        "cells": [
+          "Rifampin"
+        ],
+        "exact_text": "Rifampin"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-52f3331c0c3b-r1",
+        "cells": [
+          "Clinical Impact:",
+          "Concomitant administration of atorvastatin with rifampin, an inducer of cytochrome P450 3A4 and inhibitor of OATP1B1, can lead to variable reductions in plasma concentrations of atorvastatin. Due to the dual interaction mechanism of rifampin, delayed administration of atorvastatin after administration of rifampin has been associated with a significant reduction in atorvastatin plasma concentrations."
+        ],
+        "exact_text": "Clinical Impact: | Concomitant administration of atorvastatin with rifampin, an inducer of cytochrome P450 3A4 and inhibitor of OATP1B1, can lead to variable reductions in plasma concentrations of atorvastatin. Due to the dual interaction mechanism of rifampin, delayed administration of atorvastatin after administration of rifampin has been associated with a significant reduction in atorvastatin plasma concentrations."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-52f3331c0c3b-r2",
+        "cells": [
+          "Intervention:",
+          "Administer atorvastatin and rifampin simultaneously."
+        ],
+        "exact_text": "Intervention: | Administer atorvastatin and rifampin simultaneously."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-52f3331c0c3b"
+  },
+  {
+    "id": "atorvastatin-v1-4ece70349ef254aa6631",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.3 Atorvastatin Effects on Other Drugs",
+    "text": "Table 4 presents atorvastatin’s effect on other drugs and instructions for preventing or managing them.",
+    "original_en": "Table 4 presents atorvastatin’s effect on other drugs and instructions for preventing or managing them.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "f10dbc43dd371ea901687fcb467ec826b6a791b340cb14d526c997a610253c42",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction"
+  },
+  {
+    "id": "atorvastatin-v1-e2a2d1c55c9611dde612",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.3 Atorvastatin Effects on Other Drugs",
+    "text": "Oral Contraceptives\nClinical Impact: | Co-administration of atorvastatin and an oral contraceptive increased plasma concentrations of norethindrone and ethinyl estradiol [see Clinical Pharmacology (12.3) ].\nIntervention: | Consider this when selecting an oral contraceptive for patients taking atorvastatin.",
+    "original_en": "Oral Contraceptives\nClinical Impact: | Co-administration of atorvastatin and an oral contraceptive increased plasma concentrations of norethindrone and ethinyl estradiol [see Clinical Pharmacology (12.3) ].\nIntervention: | Consider this when selecting an oral contraceptive for patients taking atorvastatin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "85038b5adebaa0989f83e2b75cf1c48ad0934162c06ecef437ef7500d1dbbabe",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-d32665a81c66",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-d32665a81c66-r0",
+        "cells": [
+          "Oral Contraceptives"
+        ],
+        "exact_text": "Oral Contraceptives"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-d32665a81c66-r1",
+        "cells": [
+          "Clinical Impact:",
+          "Co-administration of atorvastatin and an oral contraceptive increased plasma concentrations of norethindrone and ethinyl estradiol [see Clinical Pharmacology (12.3) ]."
+        ],
+        "exact_text": "Clinical Impact: | Co-administration of atorvastatin and an oral contraceptive increased plasma concentrations of norethindrone and ethinyl estradiol [see Clinical Pharmacology (12.3) ]."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-d32665a81c66-r2",
+        "cells": [
+          "Intervention:",
+          "Consider this when selecting an oral contraceptive for patients taking atorvastatin."
+        ],
+        "exact_text": "Intervention: | Consider this when selecting an oral contraceptive for patients taking atorvastatin."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-d32665a81c66"
+  },
+  {
+    "id": "atorvastatin-v1-d7e7c41b71603c24c9fb",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "7.3 Atorvastatin Effects on Other Drugs",
+    "text": "Digoxin\nClinical Impact: | When multiple doses of atorvastatin and digoxin were co-administered, steady state plasma digoxin concentrations increased [see Clinical Pharmacology (12.3) ].\nIntervention: | Monitor patients taking digoxin appropriately.",
+    "original_en": "Digoxin\nClinical Impact: | When multiple doses of atorvastatin and digoxin were co-administered, steady state plasma digoxin concentrations increased [see Clinical Pharmacology (12.3) ].\nIntervention: | Monitor patients taking digoxin appropriately.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "9c0945e1bcb8a65b501ccfd91b9c02e21501b26879fd388253f77f9f7c15c13b",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "atorvastatin-v1-table-d32665a81c66",
+    "rows": [
+      {
+        "row_id": "atorvastatin-v1-table-d32665a81c66-r3",
+        "cells": [
+          "Digoxin"
+        ],
+        "exact_text": "Digoxin"
+      },
+      {
+        "row_id": "atorvastatin-v1-table-d32665a81c66-r4",
+        "cells": [
+          "Clinical Impact:",
+          "When multiple doses of atorvastatin and digoxin were co-administered, steady state plasma digoxin concentrations increased [see Clinical Pharmacology (12.3) ]."
+        ],
+        "exact_text": "Clinical Impact: | When multiple doses of atorvastatin and digoxin were co-administered, steady state plasma digoxin concentrations increased [see Clinical Pharmacology (12.3) ]."
+      },
+      {
+        "row_id": "atorvastatin-v1-table-d32665a81c66-r5",
+        "cells": [
+          "Intervention:",
+          "Monitor patients taking digoxin appropriately."
+        ],
+        "exact_text": "Intervention: | Monitor patients taking digoxin appropriately."
+      }
+    ],
+    "headers": [],
+    "parent_id": "atorvastatin-v1-table-d32665a81c66"
+  },
+  {
+    "id": "atorvastatin-v1-39aa166bd8f317e4a181",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Risk Summary",
+    "original_en": "Risk Summary",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "b6aafcf5bd2c8f42080042913eb206d66a0e31e5b2747740ffa93f11f3dea414",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-e69a5bb114076b3abb98",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Discontinue atorvastatin when pregnancy is recognized. Alternatively, consider the ongoing therapeutic needs of the individual patient. Atorvastatin decreases synthesis of cholesterol and possibly other biologically active substances derived from cholesterol; therefore, atorvastatin may cause fetal harm when administered to pregnant patients based on the mechanism of action [see Clinical Pharmacology (12.1) ] . In addition, treatment of hyperlipidemia is not generally necessary during pregnancy. Atherosclerosis is a chronic process and the discontinuation of lipid-lowering drugs during pregnancy should have little impact on the outcome of long-term therapy of primary hyperlipidemia for most patients.",
+    "original_en": "Discontinue atorvastatin when pregnancy is recognized. Alternatively, consider the ongoing therapeutic needs of the individual patient. Atorvastatin decreases synthesis of cholesterol and possibly other biologically active substances derived from cholesterol; therefore, atorvastatin may cause fetal harm when administered to pregnant patients based on the mechanism of action [see Clinical Pharmacology (12.1) ] . In addition, treatment of hyperlipidemia is not generally necessary during pregnancy. Atherosclerosis is a chronic process and the discontinuation of lipid-lowering drugs during pregnancy should have little impact on the outcome of long-term therapy of primary hyperlipidemia for most patients.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "f8089317a418b56ce06cb7552403cf6408562ea1ad7298b30d305921b222a1ec",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-d4607f8c9df6dc028738",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Available data from case series and prospective and retrospective observational cohort studies over decades of use with statins in pregnant women have not identified a drug-associated risk of major congenital malformations. Published data from prospective and retrospective observational cohort studies with atorvastatin use in pregnant women are insufficient to determine if there is a drug-associated risk of miscarriage (see Data) . In animal reproduction studies, no adverse developmental effects were observed in pregnant rats or rabbits orally administered atorvastatin at doses that resulted in up to 30 and 20 times, respectively, the human exposure at the maximum recommended human dose (MRHD) of 80 mg, based on body surface area (mg/m 2 ). In rats administered atorvastatin during gestation and lactation, decreased postnatal growth and development delay were observed at doses ≥ 6 times the MRHD (see Data) .",
+    "original_en": "Available data from case series and prospective and retrospective observational cohort studies over decades of use with statins in pregnant women have not identified a drug-associated risk of major congenital malformations. Published data from prospective and retrospective observational cohort studies with atorvastatin use in pregnant women are insufficient to determine if there is a drug-associated risk of miscarriage (see Data) . In animal reproduction studies, no adverse developmental effects were observed in pregnant rats or rabbits orally administered atorvastatin at doses that resulted in up to 30 and 20 times, respectively, the human exposure at the maximum recommended human dose (MRHD) of 80 mg, based on body surface area (mg/m 2 ). In rats administered atorvastatin during gestation and lactation, decreased postnatal growth and development delay were observed at doses ≥ 6 times the MRHD (see Data) .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "61374e7878cd244212b1011c2e71ef1d51e957ce3492a8c063ea518608f10ff7",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-8fd272b7771dc0250b01",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.",
+    "original_en": "The estimated background risk of major birth defects and miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "4aed3b93959bd753b2655fadeed45a0690f3dcbb7cb7746cc39f2d30c4965dee",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-48c2cd2034b5649710ea",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Data",
+    "original_en": "Data",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "9dbfe00da249a44cb151cceca2860f71644dbc35730492cec5ebf104400f33ea",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-1ebc60eaed0f26a5b2fc",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Human Data",
+    "original_en": "Human Data",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "692b4c6b05ae84568c9f3d71336ee5294b057958608878e57f2c486efe37b5ae",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-9d8f59a5dcb918819a12",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "A Medicaid cohort linkage study of 1,152 statin-exposed pregnant women compared to 886,996 controls did not find a significant teratogenic effect from maternal use of statins in the first trimester of pregnancy, after adjusting for potential confounders – including maternal age, diabetes mellitus, hypertension, obesity, and alcohol and tobacco use – using propensity score-based methods. The relative risk of congenital malformations between the group with statin use and the group with no statin use in the first trimester was 1.07 (95% confidence interval 0.85 to 1.37) after controlling for confounders, particularly pre-existing diabetes mellitus. There were also no statistically significant increases in any of the organ-specific malformations assessed after accounting for confounders. In the majority of pregnancies, statin treatment was initiated prior to pregnancy and was discontinued at some point in the first trimester when pregnancy was identified. Study limitations include reliance on physician coding to define the presence of a malformation, lack of control for certain confounders such as body mass index, use of prescription dispensing as verification for the use of a statin, and lack of information on non-live births.",
+    "original_en": "A Medicaid cohort linkage study of 1,152 statin-exposed pregnant women compared to 886,996 controls did not find a significant teratogenic effect from maternal use of statins in the first trimester of pregnancy, after adjusting for potential confounders – including maternal age, diabetes mellitus, hypertension, obesity, and alcohol and tobacco use – using propensity score-based methods. The relative risk of congenital malformations between the group with statin use and the group with no statin use in the first trimester was 1.07 (95% confidence interval 0.85 to 1.37) after controlling for confounders, particularly pre-existing diabetes mellitus. There were also no statistically significant increases in any of the organ-specific malformations assessed after accounting for confounders. In the majority of pregnancies, statin treatment was initiated prior to pregnancy and was discontinued at some point in the first trimester when pregnancy was identified. Study limitations include reliance on physician coding to define the presence of a malformation, lack of control for certain confounders such as body mass index, use of prescription dispensing as verification for the use of a statin, and lack of information on non-live births.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "d84c151be9c8427f9bb15b94886bee4a9da2dac44c732b1610019eb3408e40d4",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-0f8e1392c1a78027a2be",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Animal Data",
+    "original_en": "Animal Data",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "7a4da75ae8efe8c2130c070db0ffb12c47d91252d314116d47c38da050419f35",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-0bc35256ac54a4c7f6bc",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Atorvastatin was administered to pregnant rats and rabbits during organogenesis at oral doses up to 300 mg/kg/day and 100 mg/kg/day, respectively. Atorvastatin was not teratogenic in rats at doses up to 300 mg/kg/day or in rabbits at doses up to 100 mg/kg/day. These doses resulted in multiples of about 30 times (rat) or 20 times (rabbit) the human exposure at the MRHD based on surface area (mg/m 2 ). In rats, the maternally toxic dose of 300 mg/kg resulted in increased post-implantation loss and decreased fetal body weight. At the maternally toxic doses of 50 and 100 mg/kg/day in rabbits, there was increased post-implantation loss, and at 100 mg/kg/day fetal body weights were decreased.",
+    "original_en": "Atorvastatin was administered to pregnant rats and rabbits during organogenesis at oral doses up to 300 mg/kg/day and 100 mg/kg/day, respectively. Atorvastatin was not teratogenic in rats at doses up to 300 mg/kg/day or in rabbits at doses up to 100 mg/kg/day. These doses resulted in multiples of about 30 times (rat) or 20 times (rabbit) the human exposure at the MRHD based on surface area (mg/m 2 ). In rats, the maternally toxic dose of 300 mg/kg resulted in increased post-implantation loss and decreased fetal body weight. At the maternally toxic doses of 50 and 100 mg/kg/day in rabbits, there was increased post-implantation loss, and at 100 mg/kg/day fetal body weights were decreased.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "eab97bbe5435a73bf323ed62d83a90ecdd9afcd4ca1298bdfd97652b8ee5a081",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-f957a5ee3f4ad4e7a838",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "In a study in pregnant rats administered 20, 100, or 225 mg/kg/day from gestation day 7 through to lactation day 20 (weaning), there was decreased survival at birth, postnatal day 4, weaning, and post-weaning in pups of mothers dosed with 225 mg/kg/day, a dose at which maternal toxicity was observed. Pup body weight was decreased through postnatal day 21 at 100 mg/kg/day, and through postnatal day 91 at 225 mg/kg/day. Pup development was delayed (rotorod performance at 100 mg/kg/day and acoustic startle at 225 mg/kg/day; pinnae detachment and eye-opening at 225 mg/kg/day). These doses correspond to 6 times (100 mg/kg) and 22 times (225 mg/kg) the human exposure at the MRHD, based on AUC.",
+    "original_en": "In a study in pregnant rats administered 20, 100, or 225 mg/kg/day from gestation day 7 through to lactation day 20 (weaning), there was decreased survival at birth, postnatal day 4, weaning, and post-weaning in pups of mothers dosed with 225 mg/kg/day, a dose at which maternal toxicity was observed. Pup body weight was decreased through postnatal day 21 at 100 mg/kg/day, and through postnatal day 91 at 225 mg/kg/day. Pup development was delayed (rotorod performance at 100 mg/kg/day and acoustic startle at 225 mg/kg/day; pinnae detachment and eye-opening at 225 mg/kg/day). These doses correspond to 6 times (100 mg/kg) and 22 times (225 mg/kg) the human exposure at the MRHD, based on AUC.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "deaefef1e0344fbc7823f84c53b79c1fd61c114f1e6a36d5a08838c54b3fb219",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "atorvastatin-v1-3cb41b269ef88f20193b",
+    "doc_id": "atorvastatin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "1",
+    "date": "20260618",
+    "status": "active",
+    "title": "8.1 Pregnancy",
+    "text": "Atorvastatin crosses the rat placenta and reaches a level in fetal liver equivalent to that of maternal plasma.",
+    "original_en": "Atorvastatin crosses the rat placenta and reaches a level in fetal liver equivalent to that of maternal plasma.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "837234ec9a91c3dc85c219975083b0280e87d2ab3f6ff9c956f4035dac9c6ee3",
+    "ingredient_ids": [
+      "atorvastatin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  }
+]

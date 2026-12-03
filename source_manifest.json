@@ -1,0 +1,181 @@
+{
+  "retrieved_at": "2026-12-03T15:31:59.721406+00:00",
+  "course_sha": "401d7d47f0c42f205aad400fc33af3bfd3d2e5dd",
+  "sources": [
+    {
+      "doc_id": "metformin",
+      "setid": "23aa50c5-28fe-4322-b5c6-1f1c48409b16",
+      "source_version": "43",
+      "effective_date": "20260921",
+      "status": "active",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&version=43",
+      "raw_path": "corpus/originals/metformin-v43.xml",
+      "sha256": "176ea3875200f5ef644ae7edbff5f514f54d547630c462825cb7391ecf2f889c",
+      "products": [
+        {
+          "name": "Metformin Hydrochloride",
+          "form": "TABLET, FILM COATED",
+          "ingredients": [
+            "METFORMIN HYDROCHLORIDE"
+          ]
+        },
+        {
+          "name": "Metformin Hydrochloride",
+          "form": "TABLET, FILM COATED",
+          "ingredients": [
+            "METFORMIN HYDROCHLORIDE"
+          ]
+        },
+        {
+          "name": "Metformin Hydrochloride",
+          "form": "TABLET, FILM COATED",
+          "ingredients": [
+            "METFORMIN HYDROCHLORIDE"
+          ]
+        }
+      ],
+      "route": "ORAL",
+      "jurisdiction": "US",
+      "fda_approval": "application_ingredient_form_route_matched",
+      "prepared_version": "1",
+      "fda_cross_reference": [
+        {
+          "application": "ANDA077095",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22ANDA077095%22",
+          "status": "unavailable",
+          "error_type": "HTTPError"
+        }
+      ],
+      "fda_page_cross_reference": {
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077095",
+        "raw_path": "corpus\\originals\\ANDA077095-drugsfda.html",
+        "sha256": "a3ac1f8448a944f1808c4195134d068d58f466e5c396a3523fd7a56537add302",
+        "application": "ANDA077095",
+        "ingredient": "METFORMIN HYDROCHLORIDE",
+        "dosage_form_route": "TABLET;ORAL",
+        "status": "application_ingredient_form_route_matched",
+        "scope": "Сопоставление базового продукта по ANDA, веществу, таблеткам и пероральному пути; не подтверждает идентичность конкретной переупакованной редакции FDA label."
+      }
+    },
+    {
+      "doc_id": "lisinopril",
+      "setid": "88b5a2c0-6ad2-48e7-9ffe-715d9159f389",
+      "source_version": "1",
+      "effective_date": "20260706",
+      "status": "active",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=88b5a2c0-6ad2-48e7-9ffe-715d9159f389&version=1",
+      "raw_path": "corpus/originals/lisinopril-v1.xml",
+      "sha256": "174737463ff316ccfbbf6688b75c786fabc337a777dd5ef3b7f9f723023a8ced",
+      "products": [
+        {
+          "name": "Lisinopril",
+          "form": "TABLET",
+          "ingredients": [
+            "LISINOPRIL"
+          ]
+        }
+      ],
+      "route": "ORAL",
+      "jurisdiction": "US",
+      "fda_approval": "application_ingredient_form_route_matched",
+      "prepared_version": "1",
+      "fda_cross_reference": [
+        {
+          "application": "ANDA077321",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22ANDA077321%22",
+          "status": "unavailable",
+          "error_type": "HTTPError"
+        }
+      ],
+      "fda_page_cross_reference": {
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=077321",
+        "raw_path": "corpus\\originals\\ANDA077321-drugsfda.html",
+        "sha256": "c04e96aef51dcc7f2e760bd37b6e2f77956b920582d34cf94cc72c7aa86f33a2",
+        "application": "ANDA077321",
+        "ingredient": "LISINOPRIL",
+        "dosage_form_route": "TABLET;ORAL",
+        "status": "application_ingredient_form_route_matched",
+        "scope": "Сопоставление базового продукта по ANDA, веществу, таблеткам и пероральному пути; не подтверждает идентичность конкретной переупакованной редакции FDA label."
+      }
+    },
+    {
+      "doc_id": "atorvastatin",
+      "setid": "606368de-dea3-4871-aa61-c00e77ed386f",
+      "source_version": "1",
+      "effective_date": "20260618",
+      "status": "active",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=606368de-dea3-4871-aa61-c00e77ed386f&version=1",
+      "raw_path": "corpus/originals/atorvastatin-v1.xml",
+      "sha256": "9037ebd3616a80aaeccb90cfaae9ddbac07598d66d5ddfe91a03d85adeb0a190",
+      "products": [
+        {
+          "name": "Atorvastatin Calcium",
+          "form": "TABLET, FILM COATED",
+          "ingredients": [
+            "ATORVASTATIN CALCIUM TRIHYDRATE"
+          ]
+        }
+      ],
+      "route": "ORAL",
+      "jurisdiction": "US",
+      "fda_approval": "application_ingredient_form_route_matched",
+      "prepared_version": "1",
+      "fda_cross_reference": [
+        {
+          "application": "ANDA214513",
+          "url": "https://api.fda.gov/drug/drugsfda.json?search=application_number%3A%22ANDA214513%22",
+          "status": "unavailable",
+          "error_type": "HTTPError"
+        }
+      ],
+      "fda_page_cross_reference": {
+        "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214513",
+        "raw_path": "corpus\\originals\\ANDA214513-drugsfda.html",
+        "sha256": "7a0061fe4962544d3870712097198dbd3a82829bb4e7963087876847239de66b",
+        "application": "ANDA214513",
+        "ingredient": "ATORVASTATIN CALCIUM",
+        "dosage_form_route": "TABLET;ORAL",
+        "status": "application_ingredient_form_route_matched",
+        "scope": "Сопоставление базового продукта по ANDA, веществу, таблеткам и пероральному пути; не подтверждает идентичность конкретной переупакованной редакции FDA label."
+      }
+    },
+    {
+      "doc_id": "metformin",
+      "setid": "23aa50c5-28fe-4322-b5c6-1f1c48409b16",
+      "source_version": "14",
+      "effective_date": "20200713",
+      "status": "retired",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+      "raw_path": "corpus/originals/metformin-v14.xml",
+      "sha256": "14b3f0026065c4a3e4a74894accaef99699c8f2b7163b110c7a28c19403d5df8",
+      "products": [
+        {
+          "name": "Metformin Hydrochloride",
+          "form": "TABLET, FILM COATED",
+          "ingredients": [
+            "METFORMIN HYDROCHLORIDE"
+          ]
+        },
+        {
+          "name": "Metformin Hydrochloride",
+          "form": "TABLET, FILM COATED",
+          "ingredients": [
+            "METFORMIN HYDROCHLORIDE"
+          ]
+        },
+        {
+          "name": "Metformin Hydrochloride",
+          "form": "TABLET, FILM COATED",
+          "ingredients": [
+            "METFORMIN HYDROCHLORIDE"
+          ]
+        }
+      ],
+      "route": "ORAL",
+      "jurisdiction": "US",
+      "fda_approval": "not_independently_verified",
+      "prepared_version": "1"
+    }
+  ],
+  "errors": []
+}

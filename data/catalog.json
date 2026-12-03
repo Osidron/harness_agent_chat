@@ -1,0 +1,17 @@
+{
+  "metformin": ["метформин", "metformin", "metformin hydrochloride"],
+  "lisinopril": ["лизиноприл", "lisinopril"],
+  "atorvastatin": ["аторвастатин", "atorvastatin", "atorvastatin calcium"],
+  "clarithromycin": ["кларитромицин", "clarithromycin"],
+  "gemfibrozil": ["гемфиброзил", "gemfibrozil"],
+  "cyclosporine": ["циклоспорин", "cyclosporine"],
+  "aliskiren": ["алискирен", "aliskiren"],
+  "lithium": ["литий", "lithium"],
+  "digoxin": ["дигоксин", "digoxin"],
+  "warfarin": ["варфарин", "warfarin"],
+  "ibuprofen": ["ибупрофен", "ibuprofen"],
+  "topiramate": ["топирамат", "topiramate"],
+  "cimetidine": ["циметидин", "cimetidine"],
+  "dolutegravir": ["долутегравир", "dolutegravir"],
+  "ranolazine": ["ранолазин", "ranolazine"]
+}

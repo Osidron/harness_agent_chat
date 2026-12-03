@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "metformin-v14-bd4706d84d49c29bb585",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.1 Adult Dosage",
+    "text": "The recommended starting dose of metformin hydrochloride tablets is 500 mg orally twice a day or 850 mg once a day, given with meals.",
+    "original_en": "The recommended starting dose of metformin hydrochloride tablets is 500 mg orally twice a day or 850 mg once a day, given with meals.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "0f50281c1f1aa57c198cae1398c3332392bf7e894cc585fa2a3c4b9a575fd1aa",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-bac15e9743d76f5aa384",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.1 Adult Dosage",
+    "text": "Increase the dose in increments of 500 mg weekly or 850 mg every 2 weeks on the basis of glycemic control and tolerability, up to a maximum dose of 2550 mg per day, given in divided doses.",
+    "original_en": "Increase the dose in increments of 500 mg weekly or 850 mg every 2 weeks on the basis of glycemic control and tolerability, up to a maximum dose of 2550 mg per day, given in divided doses.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "d914c709281e272fa5c7f5936d82ca94d7834318c0d9d48e002d94098f742ba1",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-36c5a9bd0548fdd13ec5",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.1 Adult Dosage",
+    "text": "Doses above 2000 mg may be better tolerated given 3 times a day with meals.",
+    "original_en": "Doses above 2000 mg may be better tolerated given 3 times a day with meals.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "db7dc50cbf4a38693a9305537586e1de0f43b8332501f4d86fde66d8603117e5",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-e0b8b06e127048f64c21",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.2 Pediatric Dosage for Metformin Hydrochloride Tablets",
+    "text": "The recommended starting dose of metformin hydrochloride tablets for pediatric patients 10 years of age and older is 500 mg orally twice a day, given with meals.",
+    "original_en": "The recommended starting dose of metformin hydrochloride tablets for pediatric patients 10 years of age and older is 500 mg orally twice a day, given with meals.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "d3592e417de434cbe887d92e1aca6a79b5e5a939afdc3e6707f2db8174b57389",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-a2c29a5f22edcde94ba9",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.2 Pediatric Dosage for Metformin Hydrochloride Tablets",
+    "text": "Increase dosage in increments of 500 mg weekly on the basis of glycemic control and tolerability, up to a maximum of 2000 mg per day, given in divided doses twice daily.",
+    "original_en": "Increase dosage in increments of 500 mg weekly on the basis of glycemic control and tolerability, up to a maximum of 2000 mg per day, given in divided doses twice daily.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "c1157a86101f2090499441499e27dad806127bfa7ef725890b9a2207929b9f53",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-012745b62aec37ec5d8c",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.3 Recommendations for Use in Renal Impairment",
+    "text": "Assess renal function prior to initiation of metformin hydrochloride tablets and periodically thereafter.",
+    "original_en": "Assess renal function prior to initiation of metformin hydrochloride tablets and periodically thereafter.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "53b7759732f3f005f1a0fcb6fa81b96be1ad1aa7a8aee983f241a744ae81b8ab",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-730cb2c0b0e03b81e341",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.3 Recommendations for Use in Renal Impairment",
+    "text": "Metformin hydrochloride tablets are contraindicated in patients with an estimated glomerular filtration rate (eGFR) below 30 mL/minute/1.73 m 2 .",
+    "original_en": "Metformin hydrochloride tablets are contraindicated in patients with an estimated glomerular filtration rate (eGFR) below 30 mL/minute/1.73 m 2 .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "d63ff4ad47cba7910a7b2ad34c97cbf33a404d4aabe00c0619c4e98d2b46f47d",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-78fdd64c174145e1e1f1",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.3 Recommendations for Use in Renal Impairment",
+    "text": "Initiation of metformin hydrochloride tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended.",
+    "original_en": "Initiation of metformin hydrochloride tablets in patients with an eGFR between 30 to 45 mL/minute/1.73 m 2 is not recommended.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "9f03fb7ee9404c99d540fe5c153511107f1a4c2508093ee37981b6e9a629bb01",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-0e9a8c402e90ad20946f",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.3 Recommendations for Use in Renal Impairment",
+    "text": "In patients taking metformin hydrochloride tablets whose eGFR later falls below 45 mL/min/1.73 m 2 , assess the benefit risk of continuing therapy.",
+    "original_en": "In patients taking metformin hydrochloride tablets whose eGFR later falls below 45 mL/min/1.73 m 2 , assess the benefit risk of continuing therapy.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "3831b9098912377dac625c622d73940f8740909fe07a3ed1046c18c7d20e8b41",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-8d61604badb13745c080",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.3 Recommendations for Use in Renal Impairment",
+    "text": "Discontinue metformin hydrochloride tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].",
+    "original_en": "Discontinue metformin hydrochloride tablets if the patient’s eGFR later falls below 30 mL/minute/1.73 m 2 [see Warnings and Precautions (5.1) ].",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "39995d49f954f3390bcae8456661dbb7590388240dfa0f067c47a66c45b56d5e",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-aed2c3cb7afad268ea5a",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "2 DOSAGE AND ADMINISTRATION",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "2.4 Discontinuation for Iodinated Contrast Imaging Procedures",
+    "text": "Discontinue metformin hydrochloride tablets at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of liver disease, alcoholism, or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure; restart metformin hydrochloride tablets if renal function is stable.",
+    "original_en": "Discontinue metformin hydrochloride tablets at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of liver disease, alcoholism, or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure; restart metformin hydrochloride tablets if renal function is stable.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "21ad7bfda7632118ee95ef525ed73a563d0d8ee4318b4a906b3a0c39e6ad3861",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "dosage"
+  },
+  {
+    "id": "metformin-v14-6e505fa85c160716fcf2",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "4 CONTRAINDICATIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "4 CONTRAINDICATIONS",
+    "text": "Metformin hydrochloride tablets are contraindicated in patients with:",
+    "original_en": "Metformin hydrochloride tablets are contraindicated in patients with:",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "22cb1c811ea5cdbf441c2ec38ad41b3188cbb2431939a6ea13af513a649a5a58",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "contraindication"
+  },
+  {
+    "id": "metformin-v14-029659e3a6c13403fc91",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "4 CONTRAINDICATIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "4 CONTRAINDICATIONS",
+    "text": "Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ].",
+    "original_en": "Severe renal impairment (eGFR below 30 mL/min/1.73 m 2 ) [see Warnings and Precautions (5.1) ].",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "2bd237e598a84b2e5832efbe7c4f283964f895d6a88f9e94cad8e4a31d79ea13",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "contraindication"
+  },
+  {
+    "id": "metformin-v14-6b61d1190503a5d11e99",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "4 CONTRAINDICATIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "4 CONTRAINDICATIONS",
+    "text": "Hypersensitivity to metformin.",
+    "original_en": "Hypersensitivity to metformin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "ed096ce068eaa40d55ae6462824cb57bc5e0babfe00f251f48e22609abaa8149",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "contraindication"
+  },
+  {
+    "id": "metformin-v14-73f0ab84a1d8c4ae7820",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "4 CONTRAINDICATIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "4 CONTRAINDICATIONS",
+    "text": "Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.",
+    "original_en": "Acute or chronic metabolic acidosis, including diabetic ketoacidosis, with or without coma.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "9cee030f2fa68febcbc822ee44cb58b17303a00f55c4a737dcb821402b6cfb93",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "contraindication"
+  },
+  {
+    "id": "metformin-v14-c6c4b38720b3f10b5382",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "There have been postmarketing cases of metformin-associated lactic acidosis, including fatal cases. These cases had a subtle onset and were accompanied by nonspecific symptoms such as malaise, myalgias, abdominal pain, respiratory distress, or increased somnolence; however, hypotension and resistant bradyarrhythmias have occurred with severe acidosis. Metformin-associated lactic acidosis was characterized by elevated blood lactate concentrations (>5 mmol/L), anion gap acidosis (without evidence of ketonuria or ketonemia), and an increased lactate: pyruvate ratio; metformin plasma levels were generally >5 mcg/mL. Metformin decreases liver uptake of lactate increasing lactate blood levels which may increase the risk of lactic acidosis, especially in patients at risk.",
+    "original_en": "There have been postmarketing cases of metformin-associated lactic acidosis, including fatal cases. These cases had a subtle onset and were accompanied by nonspecific symptoms such as malaise, myalgias, abdominal pain, respiratory distress, or increased somnolence; however, hypotension and resistant bradyarrhythmias have occurred with severe acidosis. Metformin-associated lactic acidosis was characterized by elevated blood lactate concentrations (>5 mmol/L), anion gap acidosis (without evidence of ketonuria or ketonemia), and an increased lactate: pyruvate ratio; metformin plasma levels were generally >5 mcg/mL. Metformin decreases liver uptake of lactate increasing lactate blood levels which may increase the risk of lactic acidosis, especially in patients at risk.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "1bb2114e2ef44da0a2ff1116b224092b85797c11350d3255e221207d6aca727d",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-13147b71b1166fd13109",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "If metformin-associated lactic acidosis is suspected, general supportive measures should be instituted promptly in a hospital setting, along with immediate discontinuation of metformin hydrochloride. In metformin hydrochloride treated patients with a diagnosis or strong suspicion of lactic acidosis, prompt hemodialysis is recommended to correct the acidosis and remove accumulated metformin (metformin hydrochloride is dialyzable with a clearance of up to 170 mL/min under good hemodynamic conditions). Hemodialysis has often resulted in reversal of symptoms and recovery.",
+    "original_en": "If metformin-associated lactic acidosis is suspected, general supportive measures should be instituted promptly in a hospital setting, along with immediate discontinuation of metformin hydrochloride. In metformin hydrochloride treated patients with a diagnosis or strong suspicion of lactic acidosis, prompt hemodialysis is recommended to correct the acidosis and remove accumulated metformin (metformin hydrochloride is dialyzable with a clearance of up to 170 mL/min under good hemodynamic conditions). Hemodialysis has often resulted in reversal of symptoms and recovery.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "871c5b4f6f591e78665cf4708dd17ac3ef1adea8b1682e0f4b108899e48afcbe",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-953af24ae82f8815794a",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Educate patients and their families about the symptoms of lactic acidosis and, if these symptoms occur, instruct them to discontinue metformin hydrochloride and report these symptoms to their healthcare provider.",
+    "original_en": "Educate patients and their families about the symptoms of lactic acidosis and, if these symptoms occur, instruct them to discontinue metformin hydrochloride and report these symptoms to their healthcare provider.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "f60567962e7cd54125b44a517bbfcdbc31db40dcfc047531721188e93c3368f2",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-b47167af016b33f1b5d1",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "For each of the known and possible risk factors for metformin-associated lactic acidosis, recommendations to reduce the risk of and manage metformin-associated lactic acidosis are provided below:",
+    "original_en": "For each of the known and possible risk factors for metformin-associated lactic acidosis, recommendations to reduce the risk of and manage metformin-associated lactic acidosis are provided below:",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "7723fff603b8ae15c59ad80e17e46dce968b7f34e7c63f275fe43b925573169d",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-6a92475e1ca5bfb730d5",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Renal impairment —The postmarketing metformin-associated lactic acidosis cases primarily occurred in patients with significant renal impairment.",
+    "original_en": "Renal impairment —The postmarketing metformin-associated lactic acidosis cases primarily occurred in patients with significant renal impairment.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "58dd574b0ef6045df3c3f3b48296782835851faee0cc5ca2b95f2b9d9cf24427",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-7d1e679a7320363f3c56",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "The risk of metformin accumulation and metformin-associated lactic acidosis increases with the severity of renal impairment because metformin is substantially excreted by the kidney. Clinical recommendations based upon the patient’s renal function include [see Dosage and Administration (2.1) , Clinical Pharmacology (12.3) ] :",
+    "original_en": "The risk of metformin accumulation and metformin-associated lactic acidosis increases with the severity of renal impairment because metformin is substantially excreted by the kidney. Clinical recommendations based upon the patient’s renal function include [see Dosage and Administration (2.1) , Clinical Pharmacology (12.3) ] :",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "db5142573535d24c0290229316a62c37b4443cfddc401e327dfaef52481c9e31",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-e30cfeb0db5538522941",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Before initiating metformin hydrochloride, obtain an estimated glomerular filtration rate (eGFR). Metformin hydrochloride is contraindicated in patients with an eGFR less than 30 mL/min/1.73 m 2 [see Contraindications (4) ] . Initiation of metformin hydrochloride is not recommended in patients with eGFR between 30 to 45 mL/min/1.73 m 2 . Obtain an eGFR at least annually in all patients taking metformin hydrochloride. In patients at risk for the development of renal impairment (e.g., the elderly), renal function should be assessed more frequently. In patients taking metformin hydrochloride whose eGFR falls below 45 mL/min/1.73 m 2 , assess the benefit and risk of continuing therapy.",
+    "original_en": "Before initiating metformin hydrochloride, obtain an estimated glomerular filtration rate (eGFR). Metformin hydrochloride is contraindicated in patients with an eGFR less than 30 mL/min/1.73 m 2 [see Contraindications (4) ] . Initiation of metformin hydrochloride is not recommended in patients with eGFR between 30 to 45 mL/min/1.73 m 2 . Obtain an eGFR at least annually in all patients taking metformin hydrochloride. In patients at risk for the development of renal impairment (e.g., the elderly), renal function should be assessed more frequently. In patients taking metformin hydrochloride whose eGFR falls below 45 mL/min/1.73 m 2 , assess the benefit and risk of continuing therapy.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "3d361301e35d3c065b393a89e883cf2298997f5d646d70842cda19b9c0d99dff",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-1f4be51bdeb22ac5f8b7",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Drug interactions — The concomitant use of metformin hydrochloride with specific drugs may increase the risk of metformin-associated lactic acidosis: those that impair renal function, result in significant hemodynamic change, interfere with acid-base balance, or increase metformin accumulation. Consider more frequent monitoring of patients.",
+    "original_en": "Drug interactions — The concomitant use of metformin hydrochloride with specific drugs may increase the risk of metformin-associated lactic acidosis: those that impair renal function, result in significant hemodynamic change, interfere with acid-base balance, or increase metformin accumulation. Consider more frequent monitoring of patients.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "f2020fa97f888f72f5cc0455d84287b57b1b83025865ca1e68a099911f01d9f8",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-6b49974fb326cbc48a8e",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Age 65 or greater — The risk of metformin-associated lactic acidosis increases with the patient’s age because elderly patients have a greater likelihood of having hepatic, renal, or cardiac impairment than younger patients. Assess renal function more frequently in elderly patients.",
+    "original_en": "Age 65 or greater — The risk of metformin-associated lactic acidosis increases with the patient’s age because elderly patients have a greater likelihood of having hepatic, renal, or cardiac impairment than younger patients. Assess renal function more frequently in elderly patients.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "63efeacda705004f91d7573ac07b3d50a4f6b924ef0689e315ada03c2809a43e",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-8874af9942a329780c1f",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Radiologic studies with contrast — Administration of intravascular iodinated contrast agents in metformin-treated patients has led to an acute decrease in renal function and the occurrence of lactic acidosis. Stop metformin hydrochloride at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of hepatic impairment, alcoholism or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure, and restart metformin hydrochloride if renal function is stable.",
+    "original_en": "Radiologic studies with contrast — Administration of intravascular iodinated contrast agents in metformin-treated patients has led to an acute decrease in renal function and the occurrence of lactic acidosis. Stop metformin hydrochloride at the time of, or prior to, an iodinated contrast imaging procedure in patients with an eGFR between 30 and 60 mL/min/1.73 m 2 ; in patients with a history of hepatic impairment, alcoholism or heart failure; or in patients who will be administered intra-arterial iodinated contrast. Re-evaluate eGFR 48 hours after the imaging procedure, and restart metformin hydrochloride if renal function is stable.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "c5d387cea03445329834de0a23e4c10a5ce42d1388cc109237bea2d88b4205bb",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-380873aa523cf2583c08",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Surgery and other procedures — Withholding of food and fluids during surgical or other procedures may increase the risk for volume depletion, hypotension, and renal impairment. metformin hydrochloride should be temporarily discontinued while patients have restricted food and fluid intake.",
+    "original_en": "Surgery and other procedures — Withholding of food and fluids during surgical or other procedures may increase the risk for volume depletion, hypotension, and renal impairment. metformin hydrochloride should be temporarily discontinued while patients have restricted food and fluid intake.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "04ea0692f1187f573d22cd0d0f2d585d1f500452b6f48b84453e2a5e26f826e8",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-51bf461ef8779bffd6dc",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Hypoxic states — Several of the postmarketing cases of metformin-associated lactic acidosis occurred in the setting of acute congestive heart failure (particularly when accompanied by hypoperfusion and hypoxemia). Cardiovascular collapse (shock), acute myocardial infarction, sepsis, and other conditions associated with hypoxemia have been associated with lactic acidosis and may cause prerenal azotemia. When such an event occurs, discontinue metformin hydrochloride.",
+    "original_en": "Hypoxic states — Several of the postmarketing cases of metformin-associated lactic acidosis occurred in the setting of acute congestive heart failure (particularly when accompanied by hypoperfusion and hypoxemia). Cardiovascular collapse (shock), acute myocardial infarction, sepsis, and other conditions associated with hypoxemia have been associated with lactic acidosis and may cause prerenal azotemia. When such an event occurs, discontinue metformin hydrochloride.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "29028e2a8c0e4b2da48ae0fe10360eb03b284c7990ca3d3536ac31f1d4a4d2da",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-4d4b9dad5480316c07f6",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Excessive alcohol intake — Alcohol potentiates the effect of metformin on lactate metabolism. Patients should be warned against excessive alcohol intake while receiving metformin hydrochloride.",
+    "original_en": "Excessive alcohol intake — Alcohol potentiates the effect of metformin on lactate metabolism. Patients should be warned against excessive alcohol intake while receiving metformin hydrochloride.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "0ea07544919a660c6d7d2ca27ccca498142f75d713d3762f20212721d807a0ad",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-11ea94d9e3182c232cb4",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.1 Lactic Acidosis",
+    "text": "Hepatic impairment — Patients with hepatic impairment have developed cases of metformin-associated lactic acidosis. This may be due to impaired lactate clearance resulting in higher lactate blood levels. Therefore, avoid use of metformin hydrochloride in patients with clinical or laboratory evidence of hepatic disease.",
+    "original_en": "Hepatic impairment — Patients with hepatic impairment have developed cases of metformin-associated lactic acidosis. This may be due to impaired lactate clearance resulting in higher lactate blood levels. Therefore, avoid use of metformin hydrochloride in patients with clinical or laboratory evidence of hepatic disease.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "0c39f49f0391799f4f5d10cb9ce5d2e8f667666bce1de296a38448cb10a6f205",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-3f598638f36f067270f8",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.2 Vitamin B 12 Deficiency",
+    "text": "In Metformin hydrochloride clinical trials of 29-week duration, a decrease to subnormal levels of previously normal serum vitamin B 12 levels was observed in approximately 7% of patients. Such decrease, possibly due to interference with B 12 absorption from the B 12 -intrinsic factor complex, may be associated with anemia but appears to be rapidly reversible with discontinuation of metformin hydrochloride or vitamin B 12 supplementation. Certain individuals (those with inadequate vitamin B 12 or calcium intake or absorption) appear to be predisposed to developing subnormal vitamin B 12 levels. Measure hematologic parameters on an annual basis and vitamin B 12 at 2 to 3 year intervals in patients on metformin hydrochloride and manage any abnormalities [see Adverse Reactions (6.1) ] .",
+    "original_en": "In Metformin hydrochloride clinical trials of 29-week duration, a decrease to subnormal levels of previously normal serum vitamin B 12 levels was observed in approximately 7% of patients. Such decrease, possibly due to interference with B 12 absorption from the B 12 -intrinsic factor complex, may be associated with anemia but appears to be rapidly reversible with discontinuation of metformin hydrochloride or vitamin B 12 supplementation. Certain individuals (those with inadequate vitamin B 12 or calcium intake or absorption) appear to be predisposed to developing subnormal vitamin B 12 levels. Measure hematologic parameters on an annual basis and vitamin B 12 at 2 to 3 year intervals in patients on metformin hydrochloride and manage any abnormalities [see Adverse Reactions (6.1) ] .",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "ee397ba3928f2c2708eb977dc5ff0bd36f9b534b7c896054b2fb1ca8d30fd1e0",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-934f3b9a167658632b69",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.3 Hypoglycemia with Concomitant Use with Insulin and Insulin Secretagogues",
+    "text": "Insulin and insulin secretagogues (e.g., sulfonylurea) are known to cause hypoglycemia. Metformin hydrochloride may increase the risk of hypoglycemia when combined with insulin and/or an insulin secretagogue. Therefore, a lower dose of insulin or insulin secretagogue may be required to minimize the risk of hypoglycemia when used in combination with metformin hydrochloride [see Drug Interactions (7) ].",
+    "original_en": "Insulin and insulin secretagogues (e.g., sulfonylurea) are known to cause hypoglycemia. Metformin hydrochloride may increase the risk of hypoglycemia when combined with insulin and/or an insulin secretagogue. Therefore, a lower dose of insulin or insulin secretagogue may be required to minimize the risk of hypoglycemia when used in combination with metformin hydrochloride [see Drug Interactions (7) ].",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "a7fed7ba588eccdad58c0a4d41e037460bbeb5d6989d0b96c8fb603620c9950d",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-82ea436fe9b26c6a39a4",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "5 WARNINGS AND PRECAUTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "5.4 Macrovascular Outcomes",
+    "text": "There have been no clinical studies establishing conclusive evidence of macrovascular risk reduction with metformin hydrochloride.",
+    "original_en": "There have been no clinical studies establishing conclusive evidence of macrovascular risk reduction with metformin hydrochloride.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "ec0cfcf216f034b19d87e0bd9369b6f9ed8512bc9249b4a3cfcf292639debb51",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "warning"
+  },
+  {
+    "id": "metformin-v14-4b65719b43ac89b4d046",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "7 DRUG INTERACTIONS",
+    "text": "Table 3 presents clinically significant drug interactions with metformin hydrochloride.",
+    "original_en": "Table 3 presents clinically significant drug interactions with metformin hydrochloride.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "a842e030db169e9cffc9c9bfd84195e92a1680ad7716bcb735286660a2404d1c",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction"
+  },
+  {
+    "id": "metformin-v14-efdd38310e424418cc44",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "7 DRUG INTERACTIONS",
+    "text": "Carbonic Anhydrase Inhibitors\nClinical Impact: | Carbonic anhydrase inhibitors frequently cause a decrease in serum bicarbonate and induce non-anion gap, hyperchloremic metabolic acidosis. Concomitant use of these drugs with metformin hydrochloride may increase the risk for lactic acidosis.\nIntervention: | Consider more frequent monitoring of these patients.\nExamples: | Topiramate, zonisamide, acetazolamide or dichlorphenamide.",
+    "original_en": "Carbonic Anhydrase Inhibitors\nClinical Impact: | Carbonic anhydrase inhibitors frequently cause a decrease in serum bicarbonate and induce non-anion gap, hyperchloremic metabolic acidosis. Concomitant use of these drugs with metformin hydrochloride may increase the risk for lactic acidosis.\nIntervention: | Consider more frequent monitoring of these patients.\nExamples: | Topiramate, zonisamide, acetazolamide or dichlorphenamide.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "bb54db72cbb2f854f34748b35569966224e5bd3a253ad8352f5f45bb023ec1d5",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "metformin-v14-table-f88069b94fda",
+    "rows": [
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r0",
+        "cells": [
+          "Carbonic Anhydrase Inhibitors"
+        ],
+        "exact_text": "Carbonic Anhydrase Inhibitors"
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r1",
+        "cells": [
+          "Clinical Impact:",
+          "Carbonic anhydrase inhibitors frequently cause a decrease in serum bicarbonate and induce non-anion gap, hyperchloremic metabolic acidosis. Concomitant use of these drugs with metformin hydrochloride may increase the risk for lactic acidosis."
+        ],
+        "exact_text": "Clinical Impact: | Carbonic anhydrase inhibitors frequently cause a decrease in serum bicarbonate and induce non-anion gap, hyperchloremic metabolic acidosis. Concomitant use of these drugs with metformin hydrochloride may increase the risk for lactic acidosis."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r2",
+        "cells": [
+          "Intervention:",
+          "Consider more frequent monitoring of these patients."
+        ],
+        "exact_text": "Intervention: | Consider more frequent monitoring of these patients."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r3",
+        "cells": [
+          "Examples:",
+          "Topiramate, zonisamide, acetazolamide or dichlorphenamide."
+        ],
+        "exact_text": "Examples: | Topiramate, zonisamide, acetazolamide or dichlorphenamide."
+      }
+    ],
+    "headers": [],
+    "parent_id": "metformin-v14-table-f88069b94fda"
+  },
+  {
+    "id": "metformin-v14-881c0dc229a0bd675dca",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "7 DRUG INTERACTIONS",
+    "text": "Drugs that Reduce Metformin Hydrochloride Clearance\nClinical Impact: | Concomitant use of drugs that interfere with common renal tubular transport systems involved in the renal elimination of metformin (e.g., organic cationic transporter-2 [OCT2] / multidrug and toxin extrusion [MATE] inhibitors) could increase systemic exposure to metformin and may increase the risk for lactic acidosis [see Clinical Pharmacology (12.3) ].\nIntervention: | Consider the benefits and risks of concomitant use with metformin hydrochloride.\nExamples: | Ranolazine, vandetanib, dolutegravir, and cimetidine.",
+    "original_en": "Drugs that Reduce Metformin Hydrochloride Clearance\nClinical Impact: | Concomitant use of drugs that interfere with common renal tubular transport systems involved in the renal elimination of metformin (e.g., organic cationic transporter-2 [OCT2] / multidrug and toxin extrusion [MATE] inhibitors) could increase systemic exposure to metformin and may increase the risk for lactic acidosis [see Clinical Pharmacology (12.3) ].\nIntervention: | Consider the benefits and risks of concomitant use with metformin hydrochloride.\nExamples: | Ranolazine, vandetanib, dolutegravir, and cimetidine.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "9f40d6c346ceb74943d9e9ec3592b27282632f303a1e7e22c1a54b283a198f85",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "metformin-v14-table-f88069b94fda",
+    "rows": [
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r4",
+        "cells": [
+          "Drugs that Reduce Metformin Hydrochloride Clearance"
+        ],
+        "exact_text": "Drugs that Reduce Metformin Hydrochloride Clearance"
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r5",
+        "cells": [
+          "Clinical Impact:",
+          "Concomitant use of drugs that interfere with common renal tubular transport systems involved in the renal elimination of metformin (e.g., organic cationic transporter-2 [OCT2] / multidrug and toxin extrusion [MATE] inhibitors) could increase systemic exposure to metformin and may increase the risk for lactic acidosis [see Clinical Pharmacology (12.3) ]."
+        ],
+        "exact_text": "Clinical Impact: | Concomitant use of drugs that interfere with common renal tubular transport systems involved in the renal elimination of metformin (e.g., organic cationic transporter-2 [OCT2] / multidrug and toxin extrusion [MATE] inhibitors) could increase systemic exposure to metformin and may increase the risk for lactic acidosis [see Clinical Pharmacology (12.3) ]."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r6",
+        "cells": [
+          "Intervention:",
+          "Consider the benefits and risks of concomitant use with metformin hydrochloride."
+        ],
+        "exact_text": "Intervention: | Consider the benefits and risks of concomitant use with metformin hydrochloride."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r7",
+        "cells": [
+          "Examples:",
+          "Ranolazine, vandetanib, dolutegravir, and cimetidine."
+        ],
+        "exact_text": "Examples: | Ranolazine, vandetanib, dolutegravir, and cimetidine."
+      }
+    ],
+    "headers": [],
+    "parent_id": "metformin-v14-table-f88069b94fda"
+  },
+  {
+    "id": "metformin-v14-fb642735551d8927f1f6",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "7 DRUG INTERACTIONS",
+    "text": "Alcohol\nClinical Impact: | Alcohol is known to potentiate the effect of metformin on lactate metabolism.\nIntervention: | Warn patients against excessive alcohol intake while receiving metformin hydrochloride.",
+    "original_en": "Alcohol\nClinical Impact: | Alcohol is known to potentiate the effect of metformin on lactate metabolism.\nIntervention: | Warn patients against excessive alcohol intake while receiving metformin hydrochloride.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "780883fec1086f875187ae27d87d14051ea79c2e1857c33c76683e7c5eb0d8bb",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "metformin-v14-table-f88069b94fda",
+    "rows": [
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r8",
+        "cells": [
+          "Alcohol"
+        ],
+        "exact_text": "Alcohol"
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r9",
+        "cells": [
+          "Clinical Impact:",
+          "Alcohol is known to potentiate the effect of metformin on lactate metabolism."
+        ],
+        "exact_text": "Clinical Impact: | Alcohol is known to potentiate the effect of metformin on lactate metabolism."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r10",
+        "cells": [
+          "Intervention:",
+          "Warn patients against excessive alcohol intake while receiving metformin hydrochloride."
+        ],
+        "exact_text": "Intervention: | Warn patients against excessive alcohol intake while receiving metformin hydrochloride."
+      }
+    ],
+    "headers": [],
+    "parent_id": "metformin-v14-table-f88069b94fda"
+  },
+  {
+    "id": "metformin-v14-2cb4a54693e95a8e993f",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "7 DRUG INTERACTIONS",
+    "text": "Insulin Secretagogues or Insulin\nClinical Impact: | Coadministration of metformin hydrochloride with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia.\nIntervention: | Patients receiving an insulin secretagogue or insulin may require lower doses of the insulin secretagogue or insulin.",
+    "original_en": "Insulin Secretagogues or Insulin\nClinical Impact: | Coadministration of metformin hydrochloride with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia.\nIntervention: | Patients receiving an insulin secretagogue or insulin may require lower doses of the insulin secretagogue or insulin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "4a219c8f469848a0af849ab2a6de8f55560cbabab5624cb5399302b10035722b",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "metformin-v14-table-f88069b94fda",
+    "rows": [
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r11",
+        "cells": [
+          "Insulin Secretagogues or Insulin"
+        ],
+        "exact_text": "Insulin Secretagogues or Insulin"
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r12",
+        "cells": [
+          "Clinical Impact:",
+          "Coadministration of metformin hydrochloride with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia."
+        ],
+        "exact_text": "Clinical Impact: | Coadministration of metformin hydrochloride with an insulin secretagogue (e.g., sulfonylurea) or insulin may increase the risk of hypoglycemia."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r13",
+        "cells": [
+          "Intervention:",
+          "Patients receiving an insulin secretagogue or insulin may require lower doses of the insulin secretagogue or insulin."
+        ],
+        "exact_text": "Intervention: | Patients receiving an insulin secretagogue or insulin may require lower doses of the insulin secretagogue or insulin."
+      }
+    ],
+    "headers": [],
+    "parent_id": "metformin-v14-table-f88069b94fda"
+  },
+  {
+    "id": "metformin-v14-1d08fb974a7127822780",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "7 DRUG INTERACTIONS",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "7 DRUG INTERACTIONS",
+    "text": "Drugs Affecting Glycemic Control\nClinical Impact: | Certain drugs tend to produce hyperglycemia and may lead to loss of glycemic control.\nIntervention: | When such drugs are administered to a patient receiving metformin hydrochloride, observe the patient closely for loss of blood glucose control. When such drugs are withdrawn from a patient receiving metformin hydrochloride, observe the patient closely for hypoglycemia.\nExamples: | Thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blockers, and isoniazid.",
+    "original_en": "Drugs Affecting Glycemic Control\nClinical Impact: | Certain drugs tend to produce hyperglycemia and may lead to loss of glycemic control.\nIntervention: | When such drugs are administered to a patient receiving metformin hydrochloride, observe the patient closely for loss of blood glucose control. When such drugs are withdrawn from a patient receiving metformin hydrochloride, observe the patient closely for hypoglycemia.\nExamples: | Thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blockers, and isoniazid.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "dce748043694cfd47e86f7a6d4b4c1443099f19a25478f83b91227e7e06431f4",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "interaction",
+    "table_id": "metformin-v14-table-f88069b94fda",
+    "rows": [
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r14",
+        "cells": [
+          "Drugs Affecting Glycemic Control"
+        ],
+        "exact_text": "Drugs Affecting Glycemic Control"
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r15",
+        "cells": [
+          "Clinical Impact:",
+          "Certain drugs tend to produce hyperglycemia and may lead to loss of glycemic control."
+        ],
+        "exact_text": "Clinical Impact: | Certain drugs tend to produce hyperglycemia and may lead to loss of glycemic control."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r16",
+        "cells": [
+          "Intervention:",
+          "When such drugs are administered to a patient receiving metformin hydrochloride, observe the patient closely for loss of blood glucose control. When such drugs are withdrawn from a patient receiving metformin hydrochloride, observe the patient closely for hypoglycemia."
+        ],
+        "exact_text": "Intervention: | When such drugs are administered to a patient receiving metformin hydrochloride, observe the patient closely for loss of blood glucose control. When such drugs are withdrawn from a patient receiving metformin hydrochloride, observe the patient closely for hypoglycemia."
+      },
+      {
+        "row_id": "metformin-v14-table-f88069b94fda-r17",
+        "cells": [
+          "Examples:",
+          "Thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blockers, and isoniazid."
+        ],
+        "exact_text": "Examples: | Thiazides and other diuretics, corticosteroids, phenothiazines, thyroid products, estrogens, oral contraceptives, phenytoin, nicotinic acid, sympathomimetics, calcium channel blockers, and isoniazid."
+      }
+    ],
+    "headers": [],
+    "parent_id": "metformin-v14-table-f88069b94fda"
+  },
+  {
+    "id": "metformin-v14-fd0f0d0c39c9d89c6aa1",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Risk Summary",
+    "original_en": "Risk Summary",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "b6aafcf5bd2c8f42080042913eb206d66a0e31e5b2747740ffa93f11f3dea414",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-c2bb616168e7ef36f91a",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Limited data with metformin hydrochloride in pregnant women are not sufficient to determine a drug-associated risk for major birth defects or miscarriage. Published studies with metformin use during pregnancy have not reported a clear association with metformin and major birth defect or miscarriage risk [see Data]. There are risks to the mother and fetus associated with poorly controlled diabetes mellitus in pregnancy [see Clinical Considerations].",
+    "original_en": "Limited data with metformin hydrochloride in pregnant women are not sufficient to determine a drug-associated risk for major birth defects or miscarriage. Published studies with metformin use during pregnancy have not reported a clear association with metformin and major birth defect or miscarriage risk [see Data]. There are risks to the mother and fetus associated with poorly controlled diabetes mellitus in pregnancy [see Clinical Considerations].",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "95c3f904bc91cee991b0eb404e13bb069f0a254ac12522ef096d6e59645b39c3",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-79b0aa8c5db1e2511ad0",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "No adverse developmental effects were observed when metformin was administered to pregnant Sprague Dawley rats and rabbits during the period of organogenesis at doses up to 2- and 5-times, respectively, a 2550 mg clinical dose, based on body surface area [see Data].",
+    "original_en": "No adverse developmental effects were observed when metformin was administered to pregnant Sprague Dawley rats and rabbits during the period of organogenesis at doses up to 2- and 5-times, respectively, a 2550 mg clinical dose, based on body surface area [see Data].",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "9264172a38b53133b703f86aae86a44a685e68284c9ae2f6208f960138c4fa08",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-c8d274f1433fb5fd1ecb",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "The estimated background risk of major birth defects is 6 to 10% in women with pre-gestational diabetes mellitus with an HbA1C >7 and has been reported to be as high as 20 to 25% in women with a HbA1C >10. The estimated background risk of miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.",
+    "original_en": "The estimated background risk of major birth defects is 6 to 10% in women with pre-gestational diabetes mellitus with an HbA1C >7 and has been reported to be as high as 20 to 25% in women with a HbA1C >10. The estimated background risk of miscarriage for the indicated population is unknown. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "896479366e4c305c08c5a4c86bfb4d187af16d9244c7b9aac18bc65fbe83a9e6",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-8e1f655d7a48cb73bffb",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Clinical Considerations",
+    "original_en": "Clinical Considerations",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "dc1a1c1835927e69bcbcb544ea2179d6e6340cd014b995a28271d6d64a9fd0dd",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-251118dc7a493907c954",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Disease-associated maternal and/or embryo/fetal risk",
+    "original_en": "Disease-associated maternal and/or embryo/fetal risk",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "a9986b89bc4c04bd53f7bc9c3ba8ae9de78706500608e4e84931a8e1476cd40d",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-9358f24329b0cc15898e",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Poorly-controlled diabetes mellitus in pregnancy increases the maternal risk for diabetic ketoacidosis, pre-eclampsia, spontaneous abortions, preterm delivery, stillbirth and delivery complications. Poorly controlled diabetes mellitus increases the fetal risk for major birth defects, stillbirth, and macrosomia related morbidity.",
+    "original_en": "Poorly-controlled diabetes mellitus in pregnancy increases the maternal risk for diabetic ketoacidosis, pre-eclampsia, spontaneous abortions, preterm delivery, stillbirth and delivery complications. Poorly controlled diabetes mellitus increases the fetal risk for major birth defects, stillbirth, and macrosomia related morbidity.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "539492e8a33ba207b0f33294d2aea2bc1b61260932dd9ae2ac32c8a0b8dc9ea7",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-d395c5eb5d3411ff7247",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Data",
+    "original_en": "Data",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "9dbfe00da249a44cb151cceca2860f71644dbc35730492cec5ebf104400f33ea",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-3b42ccacb739d10420d2",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Human Data",
+    "original_en": "Human Data",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "692b4c6b05ae84568c9f3d71336ee5294b057958608878e57f2c486efe37b5ae",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-b59abf12fa1719469e21",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Published data from post-marketing studies have not reported a clear association with metformin and major birth defects, miscarriage, or adverse maternal or fetal outcomes when metformin was used during pregnancy. However, these studies cannot definitely establish the absence of any metformin-associated risk because of methodological limitations, including small sample size and inconsistent comparator groups.",
+    "original_en": "Published data from post-marketing studies have not reported a clear association with metformin and major birth defects, miscarriage, or adverse maternal or fetal outcomes when metformin was used during pregnancy. However, these studies cannot definitely establish the absence of any metformin-associated risk because of methodological limitations, including small sample size and inconsistent comparator groups.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "c3f6da78427b81eed1a319c733e2eb3c4745c5b897c3adf6a8a96a5dbb8b72bd",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-4d70b5fb5779cf813655",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Animal Data",
+    "original_en": "Animal Data",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "7a4da75ae8efe8c2130c070db0ffb12c47d91252d314116d47c38da050419f35",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  },
+  {
+    "id": "metformin-v14-e2cc38004848abc68728",
+    "doc_id": "metformin",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=23aa50c5-28fe-4322-b5c6-1f1c48409b16&type=zip&version=14",
+    "source_section": "8.1 Pregnancy",
+    "source_version": "14",
+    "date": "20200713",
+    "status": "retired",
+    "title": "8.1 Pregnancy",
+    "text": "Metformin hydrochloride did not adversely affect development outcomes when administered to pregnant rats and rabbits at doses up to 600 mg/kg/day. This represents an exposure of about 2 and 5 times a 2550 mg clinical dose based on body surface area comparisons for rats and rabbits, respectively. Determination of fetal concentrations demonstrated a partial placental barrier to metformin.",
+    "original_en": "Metformin hydrochloride did not adversely affect development outcomes when administered to pregnant rats and rabbits at doses up to 600 mg/kg/day. This represents an exposure of about 2 and 5 times a 2550 mg clinical dose based on body surface area comparisons for rats and rabbits, respectively. Determination of fetal concentrations demonstrated a partial placental barrier to metformin.",
+    "translation_ru": null,
+    "translation_status": "pending_review",
+    "content_hash": "a6952cfa49f5f9eadb2f7d950a05ec3947e1ebae96c0a65eaab93b667fc89de6",
+    "ingredient_ids": [
+      "metformin"
+    ],
+    "form": "TABLET, FILM COATED",
+    "route": "ORAL",
+    "jurisdiction": "US",
+    "category": "population"
+  }
+]
